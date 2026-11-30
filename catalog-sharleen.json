@@ -160,6 +160,26 @@
   "description": "Совкомбанк Бизнес"
  },
  {
+  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/MyFlow.ipa",
+  "status": "ok",
+  "size": 26330624,
+  "slug": "sharleen-myflow",
+  "entry": {
+   "name": "My Flow",
+   "version": "1.2",
+   "slug": "sharleen-myflow",
+   "bundleId": "com.getmyflowapp.myflow",
+   "size": 26330624,
+   "sizeFormatted": "25.1 МБ",
+   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-myflow/manifest.plist",
+   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-myflow-1.2/MyFlow.ipa",
+   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-myflow.png",
+   "searchTags": "sharleen_myflow"
+  },
+  "name": "My Flow",
+  "description": "СберЗвук"
+ },
+ {
   "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/6769063290.ipa",
   "status": "ok",
   "size": 472815122,

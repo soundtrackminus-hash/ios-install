@@ -161,6 +161,19 @@
   "searchTags": "o_move_up"
  },
  {
+  "name": "My Flow",
+  "version": "1.2",
+  "slug": "o-myflow",
+  "bundleId": "com.getmyflowapp.myflow",
+  "size": 26330682,
+  "sizeFormatted": "25.1 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-myflow/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-myflow-1.2/MyFlow.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-myflow.png",
+  "searchTags": "o_myflow",
+  "description": "СберЗвук"
+ },
+ {
   "name": "Ozon Банк",
   "version": "19.27.0",
   "slug": "o-ozon-bank",
