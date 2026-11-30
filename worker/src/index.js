@@ -4,6 +4,8 @@ const CATALOG_BASE = 'https://soundtrackminus-hash.github.io/ios-install/';
 const CATALOG_URLS = [
   CATALOG_BASE + 'catalog.json',
   CATALOG_BASE + 'catalog-other.json',
+  CATALOG_BASE + 'catalog-soundtrackminus.json',
+  CATALOG_BASE + 'catalog-sharleen.json',
 ];
 const CACHE_TTL = 60;
 const LINK_TTL = 600;   // 10 минут, потом токен исчезает сам
@@ -19,15 +21,26 @@ async function getCatalog() {
       const r = await fetch(u, { cf: { cacheTtl: CACHE_TTL, cacheEverything: true } });
       if (!r.ok) return [];
       const list = await r.json();
-      return Array.isArray(list) ? list : [];
+      return Array.isArray(list) ? list.map(flatten) : [];
     } catch (e) {
       return [];
     }
   }));
-  const data = [].concat(...parts);
+  const data = [].concat(...parts).filter(Boolean);
   if (!data.length) throw new Error('catalog unavailable');
   catalogCache = { data, at: now };
   return data;
+}
+
+// Вложенный формат (каталоги sharleen/soundtrackminus) -> плоский: {..., entry:{...}} => entry
+function flatten(entry) {
+  if (entry && entry.entry && typeof entry.entry === 'object' &&
+      !Array.isArray(entry.entry)) {
+    return Object.assign({}, entry.entry, {
+      description: entry.description || entry.entry.description,
+    });
+  }
+  return entry;
 }
 
 function randToken() {
