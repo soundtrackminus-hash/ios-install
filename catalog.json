@@ -96,6 +96,18 @@
   "searchTags": "bfbc_2"
  },
  {
+  "name": "Bulutuy",
+  "version": "26.10.1001",
+  "slug": "bulutuy",
+  "bundleId": "kz.ios.umniydom",
+  "size": 151267750,
+  "sizeFormatted": "144.3 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/bulutuy/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/bulutuy-26.10.1001/bulutuy.ipa",
+  "iconUrl": "icons/bulutuy.png",
+  "searchTags": "bulutuy"
+ },
+ {
   "name": "Carmageddon",
   "version": "1.8",
   "slug": "carmageddon",
@@ -466,6 +478,18 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/move-up-1.2/move-up.ipa",
   "iconUrl": "icons/move-up.png",
   "searchTags": "move_up"
+ },
+ {
+  "name": "My Flow",
+  "version": "1.2",
+  "slug": "my-flow",
+  "bundleId": "com.getmyflowapp.myflow",
+  "size": 26330634,
+  "sizeFormatted": "25.1 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/my-flow/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/my-flow-1.2/my-flow.ipa",
+  "iconUrl": "icons/my-flow.png",
+  "searchTags": "my_flow"
  },
  {
   "name": "NFS Shift 2",
@@ -936,6 +960,18 @@
   "searchTags": "avito"
  },
  {
+  "name": "АВК Гид",
+  "version": "6.24.0",
+  "slug": "avk-gid",
+  "bundleId": "com.avkgrupp.gid",
+  "size": 116832232,
+  "sizeFormatted": "111.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/avk-gid/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/avk-gid-6.24.0/avk-gid.ipa",
+  "iconUrl": "icons/avk-gid.png",
+  "searchTags": "avk_gid"
+ },
+ {
   "name": "Автотека",
   "version": "2.5.3",
   "slug": "avtoteka",
@@ -1020,6 +1056,30 @@
   "searchTags": "bez_nalichnykh"
  },
  {
+  "name": "Вкусняшка",
+  "version": "1.0.4",
+  "slug": "vkusnyashka",
+  "bundleId": "com.hvosty.app",
+  "size": 724256118,
+  "sizeFormatted": "690.7 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/vkusnyashka/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/vkusnyashka-1.0.4/vkusnyashka.ipa",
+  "iconUrl": "icons/vkusnyashka.png",
+  "searchTags": "vkusnyashka"
+ },
+ {
+  "name": "Во дворе",
+  "version": "1.0.5",
+  "slug": "vo-dvore",
+  "bundleId": "ru.dvor.app",
+  "size": 722900381,
+  "sizeFormatted": "689.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/vo-dvore/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/vo-dvore-1.0.5/vo-dvore.ipa",
+  "iconUrl": "icons/vo-dvore.png",
+  "searchTags": "vo_dvore"
+ },
+ {
   "name": "До вершины",
   "version": "5.6.0",
   "slug": "do-vershiny",
@@ -1078,6 +1138,18 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/karta-zhitelya-2.7.0/karta-zhitelya.ipa",
   "iconUrl": "icons/karta-zhitelya.png",
   "searchTags": "karta_zhitelya"
+ },
+ {
+  "name": "Кинодом",
+  "version": "1.0.5",
+  "slug": "kinodom",
+  "bundleId": "tv.fimstv.com",
+  "size": 93288948,
+  "sizeFormatted": "89.0 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/kinodom/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/kinodom-1.0.5/kinodom.ipa",
+  "iconUrl": "icons/kinodom.png",
+  "searchTags": "kinodom"
  },
  {
   "name": "Легко",
@@ -1152,6 +1224,18 @@
   "searchTags": "mobio"
  },
  {
+  "name": "Мой NTS",
+  "version": "2.2.0",
+  "slug": "moy-nts",
+  "bundleId": "mapi.nts.su.mobile.app",
+  "size": 148520009,
+  "sizeFormatted": "141.6 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/moy-nts/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/moy-nts-2.2.0/moy-nts.ipa",
+  "iconUrl": "icons/moy-nts.png",
+  "searchTags": "moy_nts"
+ },
+ {
   "name": "МТС Инвестиции",
   "version": "4.77.0",
   "slug": "mts-investitsii",
@@ -1162,6 +1246,18 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/mts-investitsii-4.77.0/mts-investitsii.ipa",
   "iconUrl": "icons/mts-investitsii.png",
   "searchTags": "mts_investitsii"
+ },
+ {
+  "name": "Новикомбанк (LogistIn)",
+  "version": "5.9.4",
+  "slug": "novikombank-logistin",
+  "bundleId": "com.aryana.allen.logistin",
+  "size": 7106957,
+  "sizeFormatted": "6.8 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/novikombank-logistin/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/novikombank-logistin-5.9.4/novikombank-logistin.ipa",
+  "iconUrl": "icons/novikombank-logistin.png",
+  "searchTags": "novikombank_logistin"
  },
  {
   "name": "Почта Mail.ru",
@@ -1237,13 +1333,13 @@
  },
  {
   "name": "Учим слова",
-  "version": "1.02",
+  "version": "1.07",
   "slug": "uchim-slova-main",
   "bundleId": "st.learner.main",
-  "size": 285945630,
-  "sizeFormatted": "272.7 МБ",
+  "size": 377935748,
+  "sizeFormatted": "360.4 МБ",
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/uchim-slova-main/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/uchim-slova-main-1.02/uchim-slova-main.ipa",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/uchim-slova-main-1.07/uchim-slova-main.ipa",
   "iconUrl": "icons/uchim-slova-main.png",
   "searchTags": "uchim_slova_main"
  },
