@@ -12,7 +12,7 @@
   "searchTags": "alrosa_air_company"
  },
  {
-  "name": "Anero",
+  "name": "Авито",
   "version": "230.1",
   "slug": "anero",
   "bundleId": "online.anero.app",
@@ -21,8 +21,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/anero/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/anero-230.1/anero.ipa",
   "iconUrl": "icons/anero.png",
-  "searchTags": "anero",
-  "description": "Авито"
+  "searchTags": "anero"
  },
  {
   "name": "Angry Birds",
@@ -145,7 +144,7 @@
   "searchTags": "csr_racing_2"
  },
  {
-  "name": "csr4c3",
+  "name": "CSR Racing",
   "version": "5.1.5",
   "slug": "csr4c3",
   "bundleId": "com.naturalmotion.csr4c3",
@@ -154,8 +153,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/csr4c3/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/csr4c3-5.1.5/csr4c3.ipa",
   "iconUrl": "icons/csr4c3.png",
-  "searchTags": "csr4c3",
-  "description": "CSR Racing"
+  "searchTags": "csr4c3"
  },
  {
   "name": "drdriving",
@@ -410,7 +408,7 @@
   "searchTags": "jetpack"
  },
  {
-  "name": "Kafario",
+  "name": "ВТБ инвестиции",
   "version": "2.1.0",
   "slug": "kafario",
   "bundleId": "com.samuelfab.kafario",
@@ -419,8 +417,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/kafario/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/kafario-2.1.0/kafario.ipa",
   "iconUrl": "icons/kafario.png",
-  "searchTags": "kafario",
-  "description": "ВТБ инвестиции"
+  "searchTags": "kafario"
  },
  {
   "name": "Kingdom Rush",
@@ -447,7 +444,7 @@
   "searchTags": "max"
  },
  {
-  "name": "MobileCheck",
+  "name": "Совкомбанк Бизнес",
   "version": "3.18.4",
   "slug": "mobilecheck",
   "bundleId": "com.mobilecheck.survey",
@@ -456,8 +453,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/mobilecheck/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/mobilecheck-3.18.4/mobilecheck.ipa",
   "iconUrl": "icons/mobilecheck.png",
-  "searchTags": "mobilecheck",
-  "description": "Совкомбанк Бизнес"
+  "searchTags": "mobilecheck"
  },
  {
   "name": "Most Wanted",
@@ -556,7 +552,7 @@
   "searchTags": "okko"
  },
  {
-  "name": "Online",
+  "name": "Сбербанк",
   "version": "17.6.1",
   "slug": "online",
   "bundleId": "com.inv.gen",
@@ -565,11 +561,10 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/online/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/online-17.6.1/online.ipa",
   "iconUrl": "icons/online.png",
-  "searchTags": "online",
-  "description": "Сбербанк"
+  "searchTags": "online"
  },
  {
-  "name": "PatrolKit",
+  "name": "Авито",
   "version": "234.0",
   "slug": "patrolkit",
   "bundleId": "ru.patrolkit",
@@ -578,8 +573,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/patrolkit/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/patrolkit-234.0/patrolkit.ipa",
   "iconUrl": "icons/patrolkit.png",
-  "searchTags": "patrolkit",
-  "description": "Авито"
+  "searchTags": "patrolkit"
  },
  {
   "name": "PerryGame",
@@ -642,7 +636,7 @@
   "searchTags": "relaxia"
  },
  {
-  "name": "Room Assist",
+  "name": "Дом.РФ Банк",
   "version": "1.0.2",
   "slug": "room-assist",
   "bundleId": "online.roomtop.householdings",
@@ -651,8 +645,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/room-assist/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/room-assist-1.0.2/room-assist.ipa",
   "iconUrl": "icons/room-assist.png",
-  "searchTags": "room_assist",
-  "description": "Дом.РФ Банк"
+  "searchTags": "room_assist"
  },
  {
   "name": "RStudio",
@@ -763,7 +756,7 @@
   "searchTags": "splitactivities_sapp"
  },
  {
-  "name": "Spotluma",
+  "name": "Т-Банк",
   "version": "2.8.2",
   "slug": "spotluma",
   "bundleId": "app.cleanorder.hudorban",
@@ -772,8 +765,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/spotluma/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/spotluma-2.8.2/spotluma.ipa",
   "iconUrl": "icons/spotluma.png",
-  "searchTags": "spotluma",
-  "description": "Т-Банк"
+  "searchTags": "spotluma"
  },
  {
   "name": "Stick Tennis",
@@ -824,7 +816,7 @@
   "searchTags": "texas_poker_holdem"
  },
  {
-  "name": "Tropa",
+  "name": "VK Music",
   "version": "1.3",
   "slug": "tropa",
   "bundleId": "com.oxidian.tropa",
@@ -833,8 +825,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/tropa/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/tropa-1.3/tropa.ipa",
   "iconUrl": "icons/tropa.png",
-  "searchTags": "tropa",
-  "description": "VK Music"
+  "searchTags": "tropa"
  },
  {
   "name": "v2RayTun",
@@ -933,7 +924,7 @@
   "searchTags": "world_of_goo"
  },
  {
-  "name": "Yaqin",
+  "name": "Max",
   "version": "1.3.0",
   "slug": "yaqin",
   "bundleId": "uz.yaqin.app",
@@ -942,8 +933,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/yaqin/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/yaqin-1.3.0/yaqin.ipa",
   "iconUrl": "icons/yaqin.png",
-  "searchTags": "yaqin",
-  "description": "Max"
+  "searchTags": "yaqin"
  },
  {
   "name": "ZooDelivery",
@@ -1162,7 +1152,7 @@
   "searchTags": "kinodom"
  },
  {
-  "name": "Легко",
+  "name": "Лента",
   "version": "6.89.0",
   "slug": "legko",
   "bundleId": "com.timofeykozuylichev.legko",
@@ -1171,8 +1161,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/legko/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/legko-6.89.0/legko.ipa",
   "iconUrl": "icons/legko.png",
-  "searchTags": "legko",
-  "description": "Лента"
+  "searchTags": "legko"
  },
  {
   "name": "ЛУКОЙЛ",
@@ -1199,7 +1188,7 @@
   "searchTags": "luna"
  },
  {
-  "name": "Лучше Онлайн",
+  "name": "Лента",
   "version": "1.0.0",
   "slug": "luchshe-onlayn",
   "bundleId": "com.vernerlohmus.luchshe",
@@ -1208,8 +1197,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/luchshe-onlayn/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/luchshe-onlayn-1.0.0/luchshe-onlayn.ipa",
   "iconUrl": "icons/luchshe-onlayn.png",
-  "searchTags": "luchshe_onlayn",
-  "description": "Лента"
+  "searchTags": "luchshe_onlayn"
  },
  {
   "name": "Любовь и гуси",
@@ -1224,7 +1212,7 @@
   "searchTags": "lyubov_i_gusi"
  },
  {
-  "name": "Мобио",
+  "name": "Сбермобайл",
   "version": "1.0.2",
   "slug": "mobio",
   "bundleId": "ru.tele-tie.app",
@@ -1233,8 +1221,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/mobio/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/mobio-1.0.2/mobio.ipa",
   "iconUrl": "icons/mobio.png",
-  "searchTags": "mobio",
-  "description": "Сбермобайл"
+  "searchTags": "mobio"
  },
  {
   "name": "Мой NTS",
@@ -1285,7 +1272,7 @@
   "searchTags": "pochta_mail_ru"
  },
  {
-  "name": "Сириус",
+  "name": "ВТБ Банк",
   "version": "2.0.1",
   "slug": "sirius",
   "bundleId": "com.sm.FlowTime",
@@ -1294,11 +1281,10 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sirius/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sirius-2.0.1/sirius.ipa",
   "iconUrl": "icons/sirius.png",
-  "searchTags": "sirius",
-  "description": "ВТБ Банк"
+  "searchTags": "sirius"
  },
  {
-  "name": "Сияние",
+  "name": "Сбер Инвестиции",
   "version": "4.3.0",
   "slug": "siyanie",
   "bundleId": "am.solar.app",
@@ -1307,8 +1293,7 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/siyanie/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/siyanie-4.3.0/siyanie.ipa",
   "iconUrl": "icons/siyanie.png",
-  "searchTags": "siyanie",
-  "description": "Сбер Инвестиции"
+  "searchTags": "siyanie"
  },
  {
   "name": "Стрелка Поехали",
