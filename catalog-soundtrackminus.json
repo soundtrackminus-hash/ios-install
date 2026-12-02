@@ -195,6 +195,45 @@
   "description": "Газпромнефть"
  },
  {
+  "name": "Вкусняшка: гуляем вместе",
+  "version": "1.0.4",
+  "slug": "sm-vkusnyashka",
+  "bundleId": "com.hvosty.app",
+  "size": 724256172,
+  "sizeFormatted": "690.7 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-vkusnyashka/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-vkusnyashka-1.0.4/sm-vkusnyashka.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-vkusnyashka.png",
+  "searchTags": "sm_vkusnyashka_вконтакте_vk_гуляем_вместе_прогулки_hvosty",
+  "description": "ВКонтакте"
+ },
+ {
+  "name": "Во дворе — для своих",
+  "version": "1.0.5",
+  "slug": "sm-vo-dvore",
+  "bundleId": "ru.dvor.app",
+  "size": 722900435,
+  "sizeFormatted": "689.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-vo-dvore/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-vo-dvore-1.0.5/sm-vo-dvore.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-vo-dvore.png",
+  "searchTags": "sm_vo_dvore_вконтакте_vk_соседи_двор_район_для_своих_dvor",
+  "description": "ВКонтакте"
+ },
+ {
+  "name": "Горизонт познания",
+  "version": "4.6.0",
+  "slug": "sm-gorizont-poznaniya",
+  "bundleId": "am.solidapp",
+  "size": 207941518,
+  "sizeFormatted": "198.3 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-gorizont-poznaniya/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-gorizont-poznaniya-4.6.0/sm-gorizont-poznaniya.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-gorizont-poznaniya.png",
+  "searchTags": "sm_gorizont_poznaniya_сбер_инвестиции_sber_investicii_sberbank_инвестиции_solidapp",
+  "description": "Сбер Инвестиции"
+ },
+ {
   "name": "Здоровье",
   "version": "3.13.2",
   "slug": "sm-zdorove",
@@ -219,6 +258,19 @@
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-legko.png",
   "searchTags": "sm_legko",
   "description": "Банковское приложение Легко"
+ },
+ {
+  "name": "Мой NTS",
+  "version": "2.2.0",
+  "slug": "sm-moy-nts",
+  "bundleId": "mapi.nts.su.mobile.app",
+  "size": 148520039,
+  "sizeFormatted": "141.6 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-moy-nts/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-moy-nts-2.2.0/sm-moy-nts.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-moy-nts.png",
+  "searchTags": "sm_moy_nts_дом_ру_domru_домру_nts_провайдер_интернет_myn",
+  "description": "Дом.ру"
  },
  {
   "name": "Яндекс Сим",
