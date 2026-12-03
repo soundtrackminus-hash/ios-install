@@ -21,7 +21,8 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/anero/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/anero-230.1/anero.ipa",
   "iconUrl": "icons/anero.png",
-  "searchTags": "anero"
+  "searchTags": "anero_авито_avito",
+  "description": "Авито"
  },
  {
   "name": "Angry Birds",
@@ -597,7 +598,8 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/pianowave/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/pianowave-1.2.0/pianowave.ipa",
   "iconUrl": "icons/pianowave.png",
-  "searchTags": "pianowave"
+  "searchTags": "pianowave_кинотеатр_premiere_премьер_premier",
+  "description": "Кинотеатр Premier"
  },
  {
   "name": "Real Racing 2",
@@ -1161,7 +1163,8 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/legko/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/legko-6.89.0/legko.ipa",
   "iconUrl": "icons/legko.png",
-  "searchTags": "legko"
+  "searchTags": "legko_лента_lenta",
+  "description": "Лента"
  },
  {
   "name": "ЛУКОЙЛ",

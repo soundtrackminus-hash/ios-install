@@ -22,7 +22,8 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-anero/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-anero-230.1/o-anero.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-anero.png",
-  "searchTags": "o_anero"
+  "searchTags": "o_anero_авито_avito",
+  "description": "Авито"
  },
  {
   "name": "ATOY",
@@ -47,7 +48,8 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-billfo/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-billfo-1.159.21/o-billfo.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-billfo.png",
-  "searchTags": "o_billfo"
+  "searchTags": "o_billfo_газпром_инвестиции_gazprom_invest",
+  "description": "Газпром инвестиции"
  },
  {
   "name": "Bulutuy",
@@ -207,7 +209,8 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-pianowave/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-pianowave-1.2.0/o-pianowave.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-pianowave.png",
-  "searchTags": "o_pianowave"
+  "searchTags": "o_pianowave_кинотеатр_premiere_премьер_premier",
+  "description": "Кинотеатр Premier"
  },
  {
   "name": "Raiffeisen",
@@ -421,7 +424,8 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-legko/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-legko-6.89.0/o-legko.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-legko.png",
-  "searchTags": "o_legko"
+  "searchTags": "o_legko_лента_lenta",
+  "description": "Лента"
  },
  {
   "name": "Лесента",

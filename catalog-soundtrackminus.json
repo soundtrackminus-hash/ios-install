@@ -9,8 +9,8 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-anero/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-anero-230.1/o-anero.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-anero.png",
-  "searchTags": "o_anero",
-  "description": "Мессенджер Anero для общения"
+  "searchTags": "o_anero_авито_avito",
+  "description": "Авито"
  },
  {
   "name": "ATOY",
@@ -126,8 +126,8 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-pianowave/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-pianowave-1.2.0/o-pianowave.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-pianowave.png",
-  "searchTags": "o_pianowave",
-  "description": "Музыкальное приложение PianoWave"
+  "searchTags": "o_pianowave_кинотеатр_premiere_премьер_premier",
+  "description": "Кинотеатр Premier"
  },
  {
   "name": "Simpler",
@@ -256,8 +256,8 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-legko/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-legko-6.89.0/sm-legko.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-legko.png",
-  "searchTags": "sm_legko",
-  "description": "Банковское приложение Легко"
+  "searchTags": "sm_legko_лента_lenta",
+  "description": "Лента"
  },
  {
   "name": "Мой NTS",
