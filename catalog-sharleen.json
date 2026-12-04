@@ -384,6 +384,27 @@
   "description": "ВКонтакте"
  },
  {
+  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/Вслед.ipa",
+  "status": "ok",
+  "size": 101844096,
+  "slug": "sharleen-vsled",
+  "entry": {
+   "name": "Вслед",
+   "version": "1.0.1",
+   "slug": "sharleen-vsled",
+   "bundleId": "com.alex.petnear",
+   "size": 101844096,
+   "sizeFormatted": "97.1 МБ",
+   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-vsled/manifest.plist",
+   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-vsled-1.0.1/sharleen-vsled.ipa",
+   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-vsled.png",
+   "searchTags": "sharleen_vsled_сбер_вжух_оплата_часами_sber_pay_часы_watch_petnear_vzhuh",
+   "description": "Сбер Вжух оплата часами"
+  },
+  "name": "Вслед",
+  "description": "Сбер Вжух оплата часами"
+ },
+ {
   "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/Горизонт познания.ipa",
   "status": "ok",
   "size": 207941459,

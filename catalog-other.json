@@ -377,6 +377,19 @@
   "description": "ВКонтакте"
  },
  {
+  "name": "Вслед",
+  "version": "1.0.1",
+  "slug": "o-vsled",
+  "bundleId": "com.alex.petnear",
+  "size": 101844140,
+  "sizeFormatted": "97.1 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-vsled/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-vsled-1.0.1/o-vsled.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-vsled.png",
+  "searchTags": "o_vsled_сбер_вжух_оплата_часами_sber_pay_часы_watch_petnear_vzhuh",
+  "description": "Сбер Вжух оплата часами"
+ },
+ {
   "name": "Горизонт познания",
   "version": "4.6.0",
   "slug": "o-gorizont-poznaniya",
