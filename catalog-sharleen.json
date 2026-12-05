@@ -80,66 +80,6 @@
   "description": "Рамблер почта и Сбер диск"
  },
  {
-  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/6775435476.ipa",
-  "status": "ok",
-  "size": 141476499,
-  "slug": "sharleen-getquot",
-  "entry": {
-   "name": "GetQuot",
-   "version": "2.0.0",
-   "slug": "sharleen-getquot",
-   "bundleId": "pro.smartitservices.getquote",
-   "size": 141476499,
-   "sizeFormatted": "134.9 МБ",
-   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-getquot/manifest.plist",
-   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-getquot-2.0.0/6775435476.ipa",
-   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-getquot.png",
-   "searchTags": "sharleen_getquot"
-  },
-  "name": "GetQuot",
-  "description": "ВТБ инвестиции старое"
- },
- {
-  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/6803519628.ipa",
-  "status": "ok",
-  "size": 38575581,
-  "slug": "sharleen-kafario",
-  "entry": {
-   "name": "Kafario",
-   "version": "2.1.0",
-   "slug": "sharleen-kafario",
-   "bundleId": "com.samuelfab.kafario",
-   "size": 38575581,
-   "sizeFormatted": "36.8 МБ",
-   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-kafario/manifest.plist",
-   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-kafario-2.1.0/6803519628.ipa",
-   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-kafario.png",
-   "searchTags": "sharleen_kafario"
-  },
-  "name": "Kafario",
-  "description": "ВТБ инвестиции"
- },
- {
-  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/LogistIn.ipa",
-  "status": "ok",
-  "size": 7105099,
-  "slug": "sharleen-logistin",
-  "entry": {
-   "name": "LogistIn",
-   "version": "5.9.1",
-   "slug": "sharleen-logistin",
-   "bundleId": "com.aryana.allen.logistin",
-   "size": 7105099,
-   "sizeFormatted": "6.8 МБ",
-   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-logistin/manifest.plist",
-   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-logistin-5.9.1/LogistIn.ipa",
-   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-logistin.png",
-   "searchTags": "sharleen_logistin"
-  },
-  "name": "LogistIn",
-  "description": "Новиком банк"
- },
- {
   "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/6476965022.ipa",
   "status": "ok",
   "size": 231070114,
@@ -158,26 +98,6 @@
   },
   "name": "MobileCheck",
   "description": "Совкомбанк Бизнес"
- },
- {
-  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/MyFlow.ipa",
-  "status": "ok",
-  "size": 26330624,
-  "slug": "sharleen-myflow",
-  "entry": {
-   "name": "My Flow",
-   "version": "1.2",
-   "slug": "sharleen-myflow",
-   "bundleId": "com.getmyflowapp.myflow",
-   "size": 26330624,
-   "sizeFormatted": "25.1 МБ",
-   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-myflow/manifest.plist",
-   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-myflow-1.2/MyFlow.ipa",
-   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-myflow.png",
-   "searchTags": "sharleen_myflow"
-  },
-  "name": "My Flow",
-  "description": "СберЗвук"
  },
  {
   "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/6769063290.ipa",
@@ -347,7 +267,7 @@
   "size": 724256112,
   "slug": "sharleen-vkusnyashka",
   "entry": {
-   "name": "Вкусняшка: гуляем вместе",
+   "name": "ВКонтакте (Вкусняшка: гуляем вместе)",
    "version": "1.0.4",
    "slug": "sharleen-vkusnyashka",
    "bundleId": "com.hvosty.app",
@@ -368,7 +288,7 @@
   "size": 722900375,
   "slug": "sharleen-vo-dvore",
   "entry": {
-   "name": "Во дворе — для своих",
+   "name": "ВКонтакте (Во дворе — для своих)",
    "version": "1.0.5",
    "slug": "sharleen-vo-dvore",
    "bundleId": "ru.dvor.app",
@@ -384,66 +304,65 @@
   "description": "ВКонтакте"
  },
  {
-  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/Вслед.ipa",
+  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/6775435476.ipa",
   "status": "ok",
-  "size": 101844096,
-  "slug": "sharleen-vsled",
+  "size": 141476499,
+  "slug": "sharleen-getquot",
   "entry": {
-   "name": "Вслед",
-   "version": "1.0.1",
-   "slug": "sharleen-vsled",
-   "bundleId": "com.alex.petnear",
-   "size": 101844096,
-   "sizeFormatted": "97.1 МБ",
-   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-vsled/manifest.plist",
-   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-vsled-1.0.1/sharleen-vsled.ipa",
-   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-vsled.png",
-   "searchTags": "sharleen_vsled_сбер_вжух_оплата_часами_sber_pay_часы_watch_petnear_vzhuh",
-   "description": "Сбер Вжух оплата часами"
+   "name": "ВТБ Инвестиции (GetQuot)",
+   "version": "2.0.0",
+   "slug": "sharleen-getquot",
+   "bundleId": "pro.smartitservices.getquote",
+   "size": 141476499,
+   "sizeFormatted": "134.9 МБ",
+   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-getquot/manifest.plist",
+   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-getquot-2.0.0/6775435476.ipa",
+   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-getquot.png",
+   "searchTags": "sharleen_getquot_втб_инвестиции"
   },
-  "name": "Вслед",
-  "description": "Сбер Вжух оплата часами"
+  "name": "GetQuot",
+  "description": "ВТБ инвестиции старое"
  },
  {
-  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/Горизонт познания.ipa",
+  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/6803519628.ipa",
   "status": "ok",
-  "size": 207941459,
-  "slug": "sharleen-gorizont-poznaniya",
+  "size": 38575581,
+  "slug": "sharleen-kafario",
   "entry": {
-   "name": "Горизонт познания",
-   "version": "4.6.0",
-   "slug": "sharleen-gorizont-poznaniya",
-   "bundleId": "am.solidapp",
-   "size": 207941459,
-   "sizeFormatted": "198.3 МБ",
-   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-gorizont-poznaniya/manifest.plist",
-   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-gorizont-poznaniya-4.6.0/sharleen-gorizont-poznaniya.ipa",
-   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-gorizont-poznaniya.png",
-   "searchTags": "sharleen_gorizont_poznaniya_сбер_инвестиции_sber_investicii_sberbank_инвестиции_solidapp",
-   "description": "Сбер Инвестиции"
+   "name": "ВТБ Инвестиции (Kafario)",
+   "version": "2.1.0",
+   "slug": "sharleen-kafario",
+   "bundleId": "com.samuelfab.kafario",
+   "size": 38575581,
+   "sizeFormatted": "36.8 МБ",
+   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-kafario/manifest.plist",
+   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-kafario-2.1.0/6803519628.ipa",
+   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-kafario.png",
+   "searchTags": "sharleen_kafario_втб_инвестиции"
   },
-  "name": "Горизонт познания",
-  "description": "Сбер Инвестиции"
+  "name": "Kafario",
+  "description": "ВТБ инвестиции"
  },
  {
-  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/6448322800.ipa",
+  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/Мой NTS.ipa",
   "status": "ok",
-  "size": 99046090,
-  "slug": "sharleen-zdorove",
+  "size": 148519998,
+  "slug": "sharleen-moy-nts",
   "entry": {
-   "name": "Здоровье",
-   "version": "3.13.2",
-   "slug": "sharleen-zdorove",
-   "bundleId": "kz.origon.empapp",
-   "size": 99046090,
-   "sizeFormatted": "94.5 МБ",
-   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-zdorove/manifest.plist",
-   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-zdorove-3.13.2/6448322800.ipa",
-   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-zdorove.png",
-   "searchTags": "sharleen_zdorove"
+   "name": "Дом.ру (Мой NTS)",
+   "version": "2.2.0",
+   "slug": "sharleen-moy-nts",
+   "bundleId": "mapi.nts.su.mobile.app",
+   "size": 148519998,
+   "sizeFormatted": "141.6 МБ",
+   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-moy-nts/manifest.plist",
+   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-moy-nts-2.2.0/sharleen-moy-nts.ipa",
+   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-moy-nts.png",
+   "searchTags": "sharleen_moy_nts_дом_ру_domru_домру_nts_провайдер_интернет_myn",
+   "description": "Дом.ру"
   },
-  "name": "Здоровье",
-  "description": "СОГАЗ"
+  "name": "Мой NTS",
+  "description": "Дом.ру"
  },
  {
   "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/6816046522.ipa",
@@ -467,25 +386,24 @@
   "description": "Лента"
  },
  {
-  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/Мой NTS.ipa",
+  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/LogistIn.ipa",
   "status": "ok",
-  "size": 148519998,
-  "slug": "sharleen-moy-nts",
+  "size": 7105099,
+  "slug": "sharleen-logistin",
   "entry": {
-   "name": "Мой NTS",
-   "version": "2.2.0",
-   "slug": "sharleen-moy-nts",
-   "bundleId": "mapi.nts.su.mobile.app",
-   "size": 148519998,
-   "sizeFormatted": "141.6 МБ",
-   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-moy-nts/manifest.plist",
-   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-moy-nts-2.2.0/sharleen-moy-nts.ipa",
-   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-moy-nts.png",
-   "searchTags": "sharleen_moy_nts_дом_ру_domru_домру_nts_провайдер_интернет_myn",
-   "description": "Дом.ру"
+   "name": "Новикомбанк (LogistIn)",
+   "version": "5.9.1",
+   "slug": "sharleen-logistin",
+   "bundleId": "com.aryana.allen.logistin",
+   "size": 7105099,
+   "sizeFormatted": "6.8 МБ",
+   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-logistin/manifest.plist",
+   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-logistin-5.9.1/LogistIn.ipa",
+   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-logistin.png",
+   "searchTags": "sharleen_logistin_новикомбанк"
   },
-  "name": "Мой NTS",
-  "description": "Дом.ру"
+  "name": "LogistIn",
+  "description": "Новиком банк"
  },
  {
   "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/771700826.ipa",
@@ -506,6 +424,88 @@
   },
   "name": "Почта России",
   "description": "Почта России"
+ },
+ {
+  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/Вслед.ipa",
+  "status": "ok",
+  "size": 101844096,
+  "slug": "sharleen-vsled",
+  "entry": {
+   "name": "СберВжух (Вслед)",
+   "version": "1.0.1",
+   "slug": "sharleen-vsled",
+   "bundleId": "com.alex.petnear",
+   "size": 101844096,
+   "sizeFormatted": "97.1 МБ",
+   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-vsled/manifest.plist",
+   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-vsled-1.0.1/sharleen-vsled.ipa",
+   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-vsled.png",
+   "searchTags": "sharleen_vsled_сбер_вжух_оплата_часами_sber_pay_часы_watch_petnear_vzhuh_сбервжух",
+   "description": "Сбер Вжух оплата часами"
+  },
+  "name": "Вслед",
+  "description": "Сбер Вжух оплата часами"
+ },
+ {
+  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/MyFlow.ipa",
+  "status": "ok",
+  "size": 26330624,
+  "slug": "sharleen-myflow",
+  "entry": {
+   "name": "СберЗвук (My Flow)",
+   "version": "1.2",
+   "slug": "sharleen-myflow",
+   "bundleId": "com.getmyflowapp.myflow",
+   "size": 26330624,
+   "sizeFormatted": "25.1 МБ",
+   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-myflow/manifest.plist",
+   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-myflow-1.2/MyFlow.ipa",
+   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-myflow.png",
+   "searchTags": "sharleen_myflow_сберзвук"
+  },
+  "name": "My Flow",
+  "description": "СберЗвук"
+ },
+ {
+  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/Горизонт познания.ipa",
+  "status": "ok",
+  "size": 207941459,
+  "slug": "sharleen-gorizont-poznaniya",
+  "entry": {
+   "name": "СберИнвестиции (Горизонт познания)",
+   "version": "4.6.0",
+   "slug": "sharleen-gorizont-poznaniya",
+   "bundleId": "am.solidapp",
+   "size": 207941459,
+   "sizeFormatted": "198.3 МБ",
+   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-gorizont-poznaniya/manifest.plist",
+   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-gorizont-poznaniya-4.6.0/sharleen-gorizont-poznaniya.ipa",
+   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-gorizont-poznaniya.png",
+   "searchTags": "sharleen_gorizont_poznaniya_сбер_инвестиции_sber_investicii_sberbank_инвестиции_solidapp_сберинвестиции",
+   "description": "Сбер Инвестиции"
+  },
+  "name": "Горизонт познания",
+  "description": "Сбер Инвестиции"
+ },
+ {
+  "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/6448322800.ipa",
+  "status": "ok",
+  "size": 99046090,
+  "slug": "sharleen-zdorove",
+  "entry": {
+   "name": "СОГАЗ (Здоровье)",
+   "version": "3.13.2",
+   "slug": "sharleen-zdorove",
+   "bundleId": "kz.origon.empapp",
+   "size": 99046090,
+   "sizeFormatted": "94.5 МБ",
+   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sharleen-zdorove/manifest.plist",
+   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sharleen-zdorove-3.13.2/6448322800.ipa",
+   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sharleen-zdorove.png",
+   "searchTags": "sharleen_zdorove_согаз"
+  },
+  "name": "Здоровье",
+  "description": "СОГАЗ"
  },
  {
   "fileId": "/srv/storage/ipa/sharleenbarnts70584@hotmail.com/6804635291.ipa",

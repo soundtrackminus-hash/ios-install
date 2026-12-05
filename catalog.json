@@ -12,19 +12,6 @@
   "searchTags": "alrosa_air_company"
  },
  {
-  "name": "Авито",
-  "version": "230.1",
-  "slug": "anero",
-  "bundleId": "online.anero.app",
-  "size": 550137595,
-  "sizeFormatted": "524.7 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/anero/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/anero-230.1/anero.ipa",
-  "iconUrl": "icons/anero.png",
-  "searchTags": "anero_авито_avito",
-  "description": "Авито"
- },
- {
   "name": "Angry Birds",
   "version": "8.0.3",
   "slug": "angry-birds",
@@ -97,18 +84,6 @@
   "searchTags": "bfbc_2"
  },
  {
-  "name": "Bulutuy",
-  "version": "26.10.1001",
-  "slug": "bulutuy",
-  "bundleId": "kz.ios.umniydom",
-  "size": 151267750,
-  "sizeFormatted": "144.3 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/bulutuy/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/bulutuy-26.10.1001/bulutuy.ipa",
-  "iconUrl": "icons/bulutuy.png",
-  "searchTags": "bulutuy"
- },
- {
   "name": "Carmageddon",
   "version": "1.8",
   "slug": "carmageddon",
@@ -133,18 +108,6 @@
   "searchTags": "cloud_mail"
  },
  {
-  "name": "CSR Racing 2",
-  "version": "6.7.2",
-  "slug": "csr-racing-2",
-  "bundleId": "com.naturalmotion.customstreetracer2",
-  "size": 1477801056,
-  "sizeFormatted": "1409.3 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/csr-racing-2/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/csr-racing-2-6.7.2/csr-racing-2.ipa",
-  "iconUrl": "icons/csr-racing-2.png",
-  "searchTags": "csr_racing_2"
- },
- {
   "name": "CSR Racing",
   "version": "5.1.5",
   "slug": "csr4c3",
@@ -155,6 +118,18 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/csr4c3-5.1.5/csr4c3.ipa",
   "iconUrl": "icons/csr4c3.png",
   "searchTags": "csr4c3"
+ },
+ {
+  "name": "CSR Racing 2",
+  "version": "6.7.2",
+  "slug": "csr-racing-2",
+  "bundleId": "com.naturalmotion.customstreetracer2",
+  "size": 1477801056,
+  "sizeFormatted": "1409.3 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/csr-racing-2/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/csr-racing-2-6.7.2/csr-racing-2.ipa",
+  "iconUrl": "icons/csr-racing-2.png",
+  "searchTags": "csr_racing_2"
  },
  {
   "name": "drdriving",
@@ -217,30 +192,6 @@
   "searchTags": "filehub"
  },
  {
-  "name": "FinNews",
-  "version": "4.17.0",
-  "slug": "finnews",
-  "bundleId": "org.news.finance.io",
-  "size": 193402491,
-  "sizeFormatted": "184.4 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/finnews/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/finnews-4.17.0/finnews.ipa",
-  "iconUrl": "icons/finnews.png",
-  "searchTags": "finnews"
- },
- {
-  "name": "FuelInTime",
-  "version": "1.3",
-  "slug": "fuelintime",
-  "bundleId": "com.ivars.fueltime",
-  "size": 218825843,
-  "sizeFormatted": "208.7 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/fuelintime/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/fuelintime-1.3/fuelintime.ipa",
-  "iconUrl": "icons/fuelintime.png",
-  "searchTags": "fuelintime"
- },
- {
   "name": "gangstar3",
   "version": "1.4.11",
   "slug": "gangstar3",
@@ -251,18 +202,6 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/gangstar3-1.4.11/gangstar3.ipa",
   "iconUrl": "icons/gangstar3.png",
   "searchTags": "gangstar3"
- },
- {
-  "name": "GetQuot",
-  "version": "2.0.0",
-  "slug": "getquot",
-  "bundleId": "pro.smartitservices.getquote",
-  "size": 142570252,
-  "sizeFormatted": "136.0 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/getquot/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/getquot-2.0.0/getquot.ipa",
-  "iconUrl": "icons/getquot.png",
-  "searchTags": "getquot"
  },
  {
   "name": "GTA III",
@@ -337,18 +276,6 @@
   "searchTags": "hot_pursuit"
  },
  {
-  "name": "iManager",
-  "version": "1.11",
-  "slug": "imanager",
-  "bundleId": "am.invest.imanager",
-  "size": 228313258,
-  "sizeFormatted": "217.7 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/imanager/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/imanager-1.11/imanager.ipa",
-  "iconUrl": "icons/imanager.png",
-  "searchTags": "imanager"
- },
- {
   "name": "INCY",
   "version": "2.6.2",
   "slug": "incy",
@@ -409,18 +336,6 @@
   "searchTags": "jetpack"
  },
  {
-  "name": "ВТБ инвестиции",
-  "version": "2.1.0",
-  "slug": "kafario",
-  "bundleId": "com.samuelfab.kafario",
-  "size": 38620943,
-  "sizeFormatted": "36.8 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/kafario/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/kafario-2.1.0/kafario.ipa",
-  "iconUrl": "icons/kafario.png",
-  "searchTags": "kafario"
- },
- {
   "name": "Kingdom Rush",
   "version": "6.4.22",
   "slug": "kingdom-rush",
@@ -445,16 +360,16 @@
   "searchTags": "max"
  },
  {
-  "name": "Совкомбанк Бизнес",
-  "version": "3.18.4",
-  "slug": "mobilecheck",
-  "bundleId": "com.mobilecheck.survey",
-  "size": 231070108,
-  "sizeFormatted": "220.4 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/mobilecheck/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/mobilecheck-3.18.4/mobilecheck.ipa",
-  "iconUrl": "icons/mobilecheck.png",
-  "searchTags": "mobilecheck"
+  "name": "Max",
+  "version": "1.3.0",
+  "slug": "yaqin",
+  "bundleId": "uz.yaqin.app",
+  "size": 71053429,
+  "sizeFormatted": "67.8 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/yaqin/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/yaqin-1.3.0/yaqin.ipa",
+  "iconUrl": "icons/yaqin.png",
+  "searchTags": "yaqin"
  },
  {
   "name": "Most Wanted",
@@ -467,30 +382,6 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/most-wanted-1.1.3/most-wanted.ipa",
   "iconUrl": "icons/most-wanted.png",
   "searchTags": "most_wanted"
- },
- {
-  "name": "Move Up",
-  "version": "1.2",
-  "slug": "move-up",
-  "bundleId": "com.moveupwithai.app",
-  "size": 287297350,
-  "sizeFormatted": "274.0 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/move-up/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/move-up-1.2/move-up.ipa",
-  "iconUrl": "icons/move-up.png",
-  "searchTags": "move_up"
- },
- {
-  "name": "My Flow",
-  "version": "1.2",
-  "slug": "my-flow",
-  "bundleId": "com.getmyflowapp.myflow",
-  "size": 26330634,
-  "sizeFormatted": "25.1 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/my-flow/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/my-flow-1.2/my-flow.ipa",
-  "iconUrl": "icons/my-flow.png",
-  "searchTags": "my_flow"
  },
  {
   "name": "NFS Shift 2",
@@ -553,30 +444,6 @@
   "searchTags": "okko"
  },
  {
-  "name": "Сбербанк",
-  "version": "17.6.1",
-  "slug": "online",
-  "bundleId": "com.inv.gen",
-  "size": 532018407,
-  "sizeFormatted": "507.4 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/online/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/online-17.6.1/online.ipa",
-  "iconUrl": "icons/online.png",
-  "searchTags": "online"
- },
- {
-  "name": "Авито",
-  "version": "234.0",
-  "slug": "patrolkit",
-  "bundleId": "ru.patrolkit",
-  "size": 472815117,
-  "sizeFormatted": "450.9 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/patrolkit/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/patrolkit-234.0/patrolkit.ipa",
-  "iconUrl": "icons/patrolkit.png",
-  "searchTags": "patrolkit"
- },
- {
   "name": "PerryGame",
   "version": "1.7.7",
   "slug": "perrygame",
@@ -587,19 +454,6 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/perrygame-1.7.7/perrygame.ipa",
   "iconUrl": "icons/perrygame.png",
   "searchTags": "perrygame"
- },
- {
-  "name": "PianoWave",
-  "version": "1.2.0",
-  "slug": "pianowave",
-  "bundleId": "com.pianowave.musicgame",
-  "size": 71579491,
-  "sizeFormatted": "68.3 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/pianowave/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/pianowave-1.2.0/pianowave.ipa",
-  "iconUrl": "icons/pianowave.png",
-  "searchTags": "pianowave_кинотеатр_premiere_премьер_premier",
-  "description": "Кинотеатр Premier"
  },
  {
   "name": "Real Racing 2",
@@ -638,18 +492,6 @@
   "searchTags": "relaxia"
  },
  {
-  "name": "Дом.РФ Банк",
-  "version": "1.0.2",
-  "slug": "room-assist",
-  "bundleId": "online.roomtop.householdings",
-  "size": 155886582,
-  "sizeFormatted": "148.7 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/room-assist/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/room-assist-1.0.2/room-assist.ipa",
-  "iconUrl": "icons/room-assist.png",
-  "searchTags": "room_assist"
- },
- {
   "name": "RStudio",
   "version": "1.0.2",
   "slug": "rstudio",
@@ -672,18 +514,6 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/rutube-46.6/rutube.ipa",
   "iconUrl": "icons/rutube.png",
   "searchTags": "rutube"
- },
- {
-  "name": "SCB Notes",
-  "version": "1.1",
-  "slug": "scb-notes",
-  "bundleId": "org.mydiary",
-  "size": 115856662,
-  "sizeFormatted": "110.5 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/scb-notes/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/scb-notes-1.1/scb-notes.ipa",
-  "iconUrl": "icons/scb-notes.png",
-  "searchTags": "scb_notes"
  },
  {
   "name": "Shedevrus",
@@ -722,18 +552,6 @@
   "searchTags": "solar_walk"
  },
  {
-  "name": "SpeakaBoo",
-  "version": "2.1",
-  "slug": "speakaboo",
-  "bundleId": "app.speakaboo.com",
-  "size": 189685581,
-  "sizeFormatted": "180.9 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/speakaboo/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/speakaboo-2.1/speakaboo.ipa",
-  "iconUrl": "icons/speakaboo.png",
-  "searchTags": "speakaboo"
- },
- {
   "name": "SplitActivities",
   "version": "28052025.3",
   "slug": "splitactivities",
@@ -756,18 +574,6 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/splitactivities-sapp-28052025.3/splitactivities-sapp.ipa",
   "iconUrl": "icons/splitactivities-sapp.png",
   "searchTags": "splitactivities_sapp"
- },
- {
-  "name": "Т-Банк",
-  "version": "2.8.2",
-  "slug": "spotluma",
-  "bundleId": "app.cleanorder.hudorban",
-  "size": 467140301,
-  "sizeFormatted": "445.5 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/spotluma/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/spotluma-2.8.2/spotluma.ipa",
-  "iconUrl": "icons/spotluma.png",
-  "searchTags": "spotluma"
  },
  {
   "name": "Stick Tennis",
@@ -818,18 +624,6 @@
   "searchTags": "texas_poker_holdem"
  },
  {
-  "name": "VK Music",
-  "version": "1.3",
-  "slug": "tropa",
-  "bundleId": "com.oxidian.tropa",
-  "size": 294518643,
-  "sizeFormatted": "280.9 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/tropa/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/tropa-1.3/tropa.ipa",
-  "iconUrl": "icons/tropa.png",
-  "searchTags": "tropa"
- },
- {
   "name": "v2RayTun",
   "version": "2.4.7",
   "slug": "v2raytun",
@@ -854,16 +648,16 @@
   "searchTags": "virtuatennis"
  },
  {
-  "name": "VK",
-  "version": "8.183.1",
-  "slug": "vk",
-  "bundleId": "com.vk.vkclient",
-  "size": 437223900,
-  "sizeFormatted": "417.0 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/vk/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/vk-8.183.1/vk.ipa",
-  "iconUrl": "icons/vk.png",
-  "searchTags": "vk"
+  "name": "VK Music",
+  "version": "1.3",
+  "slug": "tropa",
+  "bundleId": "com.oxidian.tropa",
+  "size": 294518643,
+  "sizeFormatted": "280.9 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/tropa/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/tropa-1.3/tropa.ipa",
+  "iconUrl": "icons/tropa.png",
+  "searchTags": "tropa"
  },
  {
   "name": "VK Music",
@@ -926,18 +720,6 @@
   "searchTags": "world_of_goo"
  },
  {
-  "name": "Max",
-  "version": "1.3.0",
-  "slug": "yaqin",
-  "bundleId": "uz.yaqin.app",
-  "size": 71053429,
-  "sizeFormatted": "67.8 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/yaqin/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/yaqin-1.3.0/yaqin.ipa",
-  "iconUrl": "icons/yaqin.png",
-  "searchTags": "yaqin"
- },
- {
   "name": "ZooDelivery",
   "version": "1.1.0",
   "slug": "zoodelivery",
@@ -951,6 +733,31 @@
  },
  {
   "name": "Авито",
+  "version": "230.1",
+  "slug": "anero",
+  "bundleId": "online.anero.app",
+  "size": 550137595,
+  "sizeFormatted": "524.7 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/anero/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/anero-230.1/anero.ipa",
+  "iconUrl": "icons/anero.png",
+  "searchTags": "anero_авито_avito",
+  "description": "Авито"
+ },
+ {
+  "name": "Авито",
+  "version": "234.0",
+  "slug": "patrolkit",
+  "bundleId": "ru.patrolkit",
+  "size": 472815117,
+  "sizeFormatted": "450.9 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/patrolkit/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/patrolkit-234.0/patrolkit.ipa",
+  "iconUrl": "icons/patrolkit.png",
+  "searchTags": "patrolkit"
+ },
+ {
+  "name": "Авито",
   "version": "200.5",
   "slug": "avito",
   "bundleId": "ru.avito.app",
@@ -960,18 +767,6 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/avito-200.5/avito.ipa",
   "iconUrl": "icons/avito.png",
   "searchTags": "avito"
- },
- {
-  "name": "АВК Гид",
-  "version": "6.24.0",
-  "slug": "avk-gid",
-  "bundleId": "com.avkgrupp.gid",
-  "size": 116832232,
-  "sizeFormatted": "111.4 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/avk-gid/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/avk-gid-6.24.0/avk-gid.ipa",
-  "iconUrl": "icons/avk-gid.png",
-  "searchTags": "avk_gid"
  },
  {
   "name": "Автотека",
@@ -998,6 +793,18 @@
   "searchTags": "ak_bars_bank"
  },
  {
+  "name": "Альфа Инвестиции (Move Up With AI)",
+  "version": "1.2",
+  "slug": "move-up",
+  "bundleId": "com.moveupwithai.app",
+  "size": 287297350,
+  "sizeFormatted": "274.0 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/move-up/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/move-up-1.2/move-up.ipa",
+  "iconUrl": "icons/move-up.png",
+  "searchTags": "move_up_альфа_инвестиции"
+ },
+ {
   "name": "Альфа-Банк",
   "version": "12.14.1",
   "slug": "alfa-bank",
@@ -1008,18 +815,6 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/alfa-bank-12.14.1/alfa-bank.ipa",
   "iconUrl": "icons/alfa-bank.png",
   "searchTags": "alfa_bank"
- },
- {
-  "name": "Афина бюджет",
-  "version": "1.7.2",
-  "slug": "afina-byudzhet",
-  "bundleId": "uz.svoybyudzhet",
-  "size": 115301269,
-  "sizeFormatted": "110.0 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/afina-byudzhet/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/afina-byudzhet-1.7.2/afina-byudzhet.ipa",
-  "iconUrl": "icons/afina-byudzhet.png",
-  "searchTags": "afina_byudzhet"
  },
  {
   "name": "Бак+Бонус",
@@ -1046,19 +841,19 @@
   "searchTags": "bakhetle"
  },
  {
-  "name": "Без наличных",
-  "version": "3.3.72",
-  "slug": "bez-nalichnykh",
-  "bundleId": "ru.stream.pay",
-  "size": 67489554,
-  "sizeFormatted": "64.4 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/bez-nalichnykh/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/bez-nalichnykh-3.3.72/bez-nalichnykh.ipa",
-  "iconUrl": "icons/bez-nalichnykh.png",
-  "searchTags": "bez_nalichnykh"
+  "name": "ВКонтакте (VK)",
+  "version": "8.183.1",
+  "slug": "vk",
+  "bundleId": "com.vk.vkclient",
+  "size": 437223900,
+  "sizeFormatted": "417.0 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/vk/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/vk-8.183.1/vk.ipa",
+  "iconUrl": "icons/vk.png",
+  "searchTags": "vk_вконтакте"
  },
  {
-  "name": "Вкусняшка",
+  "name": "ВКонтакте (Вкусняшка)",
   "version": "1.0.4",
   "slug": "vkusnyashka",
   "bundleId": "com.hvosty.app",
@@ -1067,10 +862,10 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/vkusnyashka/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/vkusnyashka-1.0.4/vkusnyashka.ipa",
   "iconUrl": "icons/vkusnyashka.png",
-  "searchTags": "vkusnyashka"
+  "searchTags": "vkusnyashka_вконтакте"
  },
  {
-  "name": "Во дворе",
+  "name": "ВКонтакте (Во дворе)",
   "version": "1.0.5",
   "slug": "vo-dvore",
   "bundleId": "ru.dvor.app",
@@ -1079,10 +874,46 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/vo-dvore/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/vo-dvore-1.0.5/vo-dvore.ipa",
   "iconUrl": "icons/vo-dvore.png",
-  "searchTags": "vo_dvore"
+  "searchTags": "vo_dvore_вконтакте"
  },
  {
-  "name": "До вершины",
+  "name": "ВТБ Банк",
+  "version": "2.0.1",
+  "slug": "sirius",
+  "bundleId": "com.sm.FlowTime",
+  "size": 397792379,
+  "sizeFormatted": "379.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sirius/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sirius-2.0.1/sirius.ipa",
+  "iconUrl": "icons/sirius.png",
+  "searchTags": "sirius"
+ },
+ {
+  "name": "ВТБ инвестиции",
+  "version": "2.1.0",
+  "slug": "kafario",
+  "bundleId": "com.samuelfab.kafario",
+  "size": 38620943,
+  "sizeFormatted": "36.8 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/kafario/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/kafario-2.1.0/kafario.ipa",
+  "iconUrl": "icons/kafario.png",
+  "searchTags": "kafario"
+ },
+ {
+  "name": "ВТБ Инвестиции (GetQuot)",
+  "version": "2.0.0",
+  "slug": "getquot",
+  "bundleId": "pro.smartitservices.getquote",
+  "size": 142570252,
+  "sizeFormatted": "136.0 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/getquot/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/getquot-2.0.0/getquot.ipa",
+  "iconUrl": "icons/getquot.png",
+  "searchTags": "getquot_втб_инвестиции"
+ },
+ {
+  "name": "Газпромбанк (До вершины)",
   "version": "5.6.0",
   "slug": "do-vershiny",
   "bundleId": "ru.to.the.top.story.prod",
@@ -1091,31 +922,56 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/do-vershiny/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/do-vershiny-5.6.0/do-vershiny.ipa",
   "iconUrl": "icons/do-vershiny.png",
-  "searchTags": "do_vershiny"
+  "searchTags": "do_vershiny_газпромбанк"
  },
  {
-  "name": "Дом йоги",
-  "version": "10.0.0",
-  "slug": "dom-yogi",
-  "bundleId": "yoga.appstore",
-  "size": 579314857,
-  "sizeFormatted": "552.5 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/dom-yogi/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/dom-yogi-10.0.0/dom-yogi.ipa",
-  "iconUrl": "icons/dom-yogi.png",
-  "searchTags": "dom_yogi"
+  "name": "Дом.ру (Мой NTS)",
+  "version": "2.2.0",
+  "slug": "moy-nts",
+  "bundleId": "mapi.nts.su.mobile.app",
+  "size": 148520009,
+  "sizeFormatted": "141.6 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/moy-nts/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/moy-nts-2.2.0/moy-nts.ipa",
+  "iconUrl": "icons/moy-nts.png",
+  "searchTags": "moy_nts_дом"
  },
  {
-  "name": "Здоровье",
-  "version": "3.13.2",
-  "slug": "zdorove",
-  "bundleId": "kz.origon.empapp",
-  "size": 99047846,
-  "sizeFormatted": "94.5 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/zdorove/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/zdorove-3.13.2/zdorove.ipa",
-  "iconUrl": "icons/zdorove.png",
-  "searchTags": "zdorove"
+  "name": "Дом.ру Бизнес (Корпоративный кабинет бизнеса)",
+  "version": "1.4.7",
+  "slug": "domru-business",
+  "bundleId": "com.business.corpcabinet",
+  "size": 61303165,
+  "sizeFormatted": "58.5 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/domru-business/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/domru-business-1.4.7/domru-business.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/domru-business.png",
+  "searchTags": "domru_business_дом_ру_бизнес_domru_business_домру_кабинет",
+  "description": "Дом.ру Бизнес"
+ },
+ {
+  "name": "Дом.РФ Банк",
+  "version": "1.0.2",
+  "slug": "room-assist",
+  "bundleId": "online.roomtop.householdings",
+  "size": 155886582,
+  "sizeFormatted": "148.7 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/room-assist/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/room-assist-1.0.2/room-assist.ipa",
+  "iconUrl": "icons/room-assist.png",
+  "searchTags": "room_assist"
+ },
+ {
+  "name": "Ингосстрах (iManager)",
+  "version": "1.11",
+  "slug": "imanager",
+  "bundleId": "am.invest.imanager",
+  "size": 228313258,
+  "sizeFormatted": "217.7 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/imanager/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/imanager-1.11/imanager.ipa",
+  "iconUrl": "icons/imanager.png",
+  "searchTags": "imanager_ингосстрах"
  },
  {
   "name": "Календарь: Умный Помощник",
@@ -1154,6 +1010,19 @@
   "searchTags": "kinodom"
  },
  {
+  "name": "Кинотеатр Premier (PianoWave)",
+  "version": "1.2.0",
+  "slug": "pianowave",
+  "bundleId": "com.pianowave.musicgame",
+  "size": 71579491,
+  "sizeFormatted": "68.3 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/pianowave/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/pianowave-1.2.0/pianowave.ipa",
+  "iconUrl": "icons/pianowave.png",
+  "searchTags": "pianowave_кинотеатр_premiere_премьер_premier",
+  "description": "Кинотеатр Premier"
+ },
+ {
   "name": "Лента",
   "version": "6.89.0",
   "slug": "legko",
@@ -1165,6 +1034,18 @@
   "iconUrl": "icons/legko.png",
   "searchTags": "legko_лента_lenta",
   "description": "Лента"
+ },
+ {
+  "name": "Лента",
+  "version": "1.0.0",
+  "slug": "luchshe-onlayn",
+  "bundleId": "com.vernerlohmus.luchshe",
+  "size": 234759138,
+  "sizeFormatted": "223.9 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/luchshe-onlayn/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/luchshe-onlayn-1.0.0/luchshe-onlayn.ipa",
+  "iconUrl": "icons/luchshe-onlayn.png",
+  "searchTags": "luchshe_onlayn"
  },
  {
   "name": "ЛУКОЙЛ",
@@ -1191,52 +1072,40 @@
   "searchTags": "luna"
  },
  {
-  "name": "Лента",
-  "version": "1.0.0",
-  "slug": "luchshe-onlayn",
-  "bundleId": "com.vernerlohmus.luchshe",
-  "size": 234759138,
-  "sizeFormatted": "223.9 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/luchshe-onlayn/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/luchshe-onlayn-1.0.0/luchshe-onlayn.ipa",
-  "iconUrl": "icons/luchshe-onlayn.png",
-  "searchTags": "luchshe_onlayn"
+  "name": "Металлинвестбанк (АВК Гид)",
+  "version": "6.24.0",
+  "slug": "avk-gid",
+  "bundleId": "com.avkgrupp.gid",
+  "size": 116832232,
+  "sizeFormatted": "111.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/avk-gid/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/avk-gid-6.24.0/avk-gid.ipa",
+  "iconUrl": "icons/avk-gid.png",
+  "searchTags": "avk_gid_металлинвестбанк"
  },
  {
-  "name": "Любовь и гуси",
-  "version": "2026.09.20",
-  "slug": "lyubov-i-gusi",
-  "bundleId": "com.loveapp.gooses",
-  "size": 180889593,
-  "sizeFormatted": "172.5 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/lyubov-i-gusi/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/lyubov-i-gusi-2026.09.20/lyubov-i-gusi.ipa",
-  "iconUrl": "icons/lyubov-i-gusi.png",
-  "searchTags": "lyubov_i_gusi"
+  "name": "МТС (Дом йоги)",
+  "version": "10.0.0",
+  "slug": "dom-yogi",
+  "bundleId": "yoga.appstore",
+  "size": 579314857,
+  "sizeFormatted": "552.5 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/dom-yogi/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/dom-yogi-10.0.0/dom-yogi.ipa",
+  "iconUrl": "icons/dom-yogi.png",
+  "searchTags": "dom_yogi_мтс"
  },
  {
-  "name": "Сбермобайл",
-  "version": "1.0.2",
-  "slug": "mobio",
-  "bundleId": "ru.tele-tie.app",
-  "size": 56725456,
-  "sizeFormatted": "54.1 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/mobio/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/mobio-1.0.2/mobio.ipa",
-  "iconUrl": "icons/mobio.png",
-  "searchTags": "mobio"
- },
- {
-  "name": "Мой NTS",
-  "version": "2.2.0",
-  "slug": "moy-nts",
-  "bundleId": "mapi.nts.su.mobile.app",
-  "size": 148520009,
-  "sizeFormatted": "141.6 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/moy-nts/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/moy-nts-2.2.0/moy-nts.ipa",
-  "iconUrl": "icons/moy-nts.png",
-  "searchTags": "moy_nts"
+  "name": "МТС Pay (Без наличных)",
+  "version": "3.3.72",
+  "slug": "bez-nalichnykh",
+  "bundleId": "ru.stream.pay",
+  "size": 67489554,
+  "sizeFormatted": "64.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/bez-nalichnykh/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/bez-nalichnykh-3.3.72/bez-nalichnykh.ipa",
+  "iconUrl": "icons/bez-nalichnykh.png",
+  "searchTags": "bez_nalichnykh_мтс_pay"
  },
  {
   "name": "МТС Инвестиции",
@@ -1275,16 +1144,28 @@
   "searchTags": "pochta_mail_ru"
  },
  {
-  "name": "ВТБ Банк",
-  "version": "2.0.1",
-  "slug": "sirius",
-  "bundleId": "com.sm.FlowTime",
-  "size": 397792379,
-  "sizeFormatted": "379.4 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sirius/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sirius-2.0.1/sirius.ipa",
-  "iconUrl": "icons/sirius.png",
-  "searchTags": "sirius"
+  "name": "ПСБ (Афина бюджет)",
+  "version": "1.7.2",
+  "slug": "afina-byudzhet",
+  "bundleId": "uz.svoybyudzhet",
+  "size": 115301269,
+  "sizeFormatted": "110.0 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/afina-byudzhet/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/afina-byudzhet-1.7.2/afina-byudzhet.ipa",
+  "iconUrl": "icons/afina-byudzhet.png",
+  "searchTags": "afina_byudzhet_псб"
+ },
+ {
+  "name": "РСХБ Банк (Любовь и гуси)",
+  "version": "2026.09.20",
+  "slug": "lyubov-i-gusi",
+  "bundleId": "com.loveapp.gooses",
+  "size": 180889593,
+  "sizeFormatted": "172.5 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/lyubov-i-gusi/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/lyubov-i-gusi-2026.09.20/lyubov-i-gusi.ipa",
+  "iconUrl": "icons/lyubov-i-gusi.png",
+  "searchTags": "lyubov_i_gusi_рсхб_банк"
  },
  {
   "name": "Сбер Инвестиции",
@@ -1299,6 +1180,141 @@
   "searchTags": "siyanie"
  },
  {
+  "name": "Сбер Умный дом (Bulutuy)",
+  "version": "26.10.1001",
+  "slug": "bulutuy",
+  "bundleId": "kz.ios.umniydom",
+  "size": 151267750,
+  "sizeFormatted": "144.3 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/bulutuy/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/bulutuy-26.10.1001/bulutuy.ipa",
+  "iconUrl": "icons/bulutuy.png",
+  "searchTags": "bulutuy_сбер_умный_дом"
+ },
+ {
+  "name": "Сбербанк",
+  "version": "17.6.1",
+  "slug": "online",
+  "bundleId": "com.inv.gen",
+  "size": 532018407,
+  "sizeFormatted": "507.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/online/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/online-17.6.1/online.ipa",
+  "iconUrl": "icons/online.png",
+  "searchTags": "online"
+ },
+ {
+  "name": "СберВжух (Вслед)",
+  "version": "1.0.1",
+  "slug": "vsled",
+  "bundleId": "com.alex.petnear",
+  "size": 101844109,
+  "sizeFormatted": "97.1 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/vsled/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/vsled-1.0.1/vsled.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/vsled.png",
+  "searchTags": "vsled_сбер_вжух_оплата_часами_sber_vzhuh_часы_watch_petnear",
+  "description": "Сбер Вжух оплата часами"
+ },
+ {
+  "name": "СберЗвук (My Flow)",
+  "version": "1.2",
+  "slug": "my-flow",
+  "bundleId": "com.getmyflowapp.myflow",
+  "size": 26330634,
+  "sizeFormatted": "25.1 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/my-flow/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/my-flow-1.2/my-flow.ipa",
+  "iconUrl": "icons/my-flow.png",
+  "searchTags": "my_flow_сберзвук"
+ },
+ {
+  "name": "СберЗвук (Oscil)",
+  "version": "1.0",
+  "slug": "oscil",
+  "bundleId": "com.getoscil.oscil",
+  "size": 27467163,
+  "sizeFormatted": "26.2 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/oscil/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/oscil-1.0/oscil.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/oscil.png",
+  "searchTags": "oscil_сберзвук_sberzvuk_звук_фокус_сбер_sber_oscil",
+  "description": "СберЗвук"
+ },
+ {
+  "name": "СберИнвестиции (Горизонт познания)",
+  "version": "4.6.0",
+  "slug": "gorizont-poznaniya",
+  "bundleId": "am.solidapp",
+  "size": 207941465,
+  "sizeFormatted": "198.3 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/gorizont-poznaniya/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/gorizont-poznaniya-4.6.0/gorizont-poznaniya.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/gorizont-poznaniya.png",
+  "searchTags": "gorizont_poznaniya_сбер_инвестиции_sber_investicii_sberbank_solidapp",
+  "description": "Сбер Инвестиции"
+ },
+ {
+  "name": "СберКидс (SpeakaBoo)",
+  "version": "2.1",
+  "slug": "speakaboo",
+  "bundleId": "app.speakaboo.com",
+  "size": 189685581,
+  "sizeFormatted": "180.9 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/speakaboo/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/speakaboo-2.1/speakaboo.ipa",
+  "iconUrl": "icons/speakaboo.png",
+  "searchTags": "speakaboo_сберкидс"
+ },
+ {
+  "name": "Сбермобайл",
+  "version": "1.0.2",
+  "slug": "mobio",
+  "bundleId": "ru.tele-tie.app",
+  "size": 56725456,
+  "sizeFormatted": "54.1 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/mobio/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/mobio-1.0.2/mobio.ipa",
+  "iconUrl": "icons/mobio.png",
+  "searchTags": "mobio"
+ },
+ {
+  "name": "Совкомбанк (SCB Notes)",
+  "version": "1.1",
+  "slug": "scb-notes",
+  "bundleId": "org.mydiary",
+  "size": 115856662,
+  "sizeFormatted": "110.5 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/scb-notes/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/scb-notes-1.1/scb-notes.ipa",
+  "iconUrl": "icons/scb-notes.png",
+  "searchTags": "scb_notes_совкомбанк"
+ },
+ {
+  "name": "Совкомбанк Бизнес",
+  "version": "3.18.4",
+  "slug": "mobilecheck",
+  "bundleId": "com.mobilecheck.survey",
+  "size": 231070108,
+  "sizeFormatted": "220.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/mobilecheck/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/mobilecheck-3.18.4/mobilecheck.ipa",
+  "iconUrl": "icons/mobilecheck.png",
+  "searchTags": "mobilecheck"
+ },
+ {
+  "name": "СОГАЗ (Здоровье)",
+  "version": "3.13.2",
+  "slug": "zdorove",
+  "bundleId": "kz.origon.empapp",
+  "size": 99047846,
+  "sizeFormatted": "94.5 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/zdorove/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/zdorove-3.13.2/zdorove.ipa",
+  "iconUrl": "icons/zdorove.png",
+  "searchTags": "zdorove_согаз"
+ },
+ {
   "name": "Стрелка Поехали",
   "version": "26.9.18",
   "slug": "strelka-poekhali",
@@ -1309,6 +1325,30 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/strelka-poekhali-26.9.18/strelka-poekhali.ipa",
   "iconUrl": "icons/strelka-poekhali.png",
   "searchTags": "strelka_poekhali"
+ },
+ {
+  "name": "Т-Банк",
+  "version": "2.8.2",
+  "slug": "spotluma",
+  "bundleId": "app.cleanorder.hudorban",
+  "size": 467140301,
+  "sizeFormatted": "445.5 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/spotluma/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/spotluma-2.8.2/spotluma.ipa",
+  "iconUrl": "icons/spotluma.png",
+  "searchTags": "spotluma"
+ },
+ {
+  "name": "Т-Банк Инвестиции (FuelInTime)",
+  "version": "1.3",
+  "slug": "fuelintime",
+  "bundleId": "com.ivars.fueltime",
+  "size": 218825843,
+  "sizeFormatted": "208.7 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/fuelintime/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/fuelintime-1.3/fuelintime.ipa",
+  "iconUrl": "icons/fuelintime.png",
+  "searchTags": "fuelintime_т-банк_инвестиции"
  },
  {
   "name": "Тинькофф",
@@ -1323,7 +1363,7 @@
   "searchTags": "tinkoff"
  },
  {
-  "name": "Учим слова",
+  "name": "Учи.Ру (Учим слова)",
   "version": "1.02",
   "slug": "uchim-slova",
   "bundleId": "st.learner.main",
@@ -1332,10 +1372,10 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/uchim-slova/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/uchim-slova-1.02/uchim-slova.ipa",
   "iconUrl": "icons/uchim-slova.png",
-  "searchTags": "uchim_slova"
+  "searchTags": "uchim_slova_учи"
  },
  {
-  "name": "Учим слова",
+  "name": "Учи.Ру (Учим слова)",
   "version": "1.07",
   "slug": "uchim-slova-main",
   "bundleId": "st.learner.main",
@@ -1344,7 +1384,19 @@
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/uchim-slova-main/manifest.plist",
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/uchim-slova-main-1.07/uchim-slova-main.ipa",
   "iconUrl": "icons/uchim-slova-main.png",
-  "searchTags": "uchim_slova_main"
+  "searchTags": "uchim_slova_main_учи"
+ },
+ {
+  "name": "ФИНУСЛУГИ (FinNews)",
+  "version": "4.17.0",
+  "slug": "finnews",
+  "bundleId": "org.news.finance.io",
+  "size": 193402491,
+  "sizeFormatted": "184.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/finnews/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/finnews-4.17.0/finnews.ipa",
+  "iconUrl": "icons/finnews.png",
+  "searchTags": "finnews_финуслуги"
  },
  {
   "name": "ЮMoney",
