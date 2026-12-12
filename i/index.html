@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#eef2f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#070a14" media="(prefers-color-scheme: dark)">
+<title>Установка приложения</title>
+<style>
+  :root{--bg:#eef2f8;--card:#fff;--text:#111827;--muted:#6b7280;--accent:#2563eb;--accent2:#1d4ed8;--line:#e5e7eb;--soft:#f3f4f6}
+  @media (prefers-color-scheme: dark){:root{--bg:#070a14;--card:#111827;--text:#f3f4f6;--muted:#9ca3af;--accent:#3b82f6;--accent2:#2563eb;--line:#1f2937;--soft:#1f2937}}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px 16px;
+       font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .inst{width:100%;max-width:400px}
+  .card{background:var(--card);border-radius:22px;padding:28px 22px 22px;text-align:center;box-shadow:0 14px 40px rgba(15,23,42,.10)}
+  .icon{width:104px;height:104px;border-radius:24px;object-fit:cover;display:block;margin:0 auto 16px;background:var(--soft)}
+  h1{font-size:1.22rem;margin:0 0 6px;line-height:1.25;word-break:break-word}
+  h2{font-size:1.1rem;margin:0 0 6px}
+  .meta{color:var(--muted);font-size:.92rem;margin:0 0 18px}
+  .btn{display:block;width:100%;border:0;border-radius:14px;padding:15px 18px;font-size:1.05rem;font-weight:600;cursor:pointer;
+       background:var(--accent);color:#fff;text-decoration:none;margin-top:10px;text-align:center}
+  .btn:active{background:var(--accent2)}
+  .btn--ghost{background:transparent;color:var(--accent);border:1px solid var(--line);font-weight:500}
+  .hint{color:var(--muted);font-size:.85rem;margin:14px 0 0;line-height:1.5}
+  .timer{font-variant-numeric:tabular-nums;color:var(--text)}
+  .qr{width:200px;height:200px;margin:4px auto 0;display:block;background:#fff;border-radius:14px;padding:8px}
+  .spinner{width:28px;height:28px;margin:10px auto 0;border:3px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:sp .9s linear infinite}
+  @keyframes sp{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<main class="inst" id="root"><div class="card"><div class="spinner"></div></div></main>
+<script>
+(function () {
+  'use strict';
+  var root = document.getElementById('root');
+  var SITE = new URL('../', location.href).href.replace(/\/+$/, '') + '/';
+  var QR_LIB = new URL('../vendor/qrcode.js', location.href).href;
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  function b64urlDecode(s) {
+    s = String(s).replace(/-/g, '+').replace(/_/g, '/');
+    while (s.length % 4) s += '=';
+    return decodeURIComponent(escape(atob(s)));
+  }
+
+  function isIOS() {
+    return /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  }
+
+  function fmt(sec) {
+    sec = Math.max(0, sec | 0);
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  function oops(title, text) {
+    root.innerHTML = '<div class="card">' +
+      '<h2>' + esc(title) + '</h2>' +
+      '<p class="meta">' + esc(text) + '</p>' +
+      '<a class="btn" href="' + SITE + '">Открыть каталог</a>' +
+      '</div>';
+  }
+
+  var raw = (location.search.match(/[?&]t=([^&]*)/) || [])[1] || '';
+  if (!raw) {
+    oops('Ссылка неполная', 'Похоже, ссылка скопировалась не целиком. Возьми свежую в каталоге.');
+    return;
+  }
+
+  var payload = null;
+  try { payload = JSON.parse(b64urlDecode(decodeURIComponent(raw))); } catch (e) {}
+  if (!payload || !payload.s) {
+    oops('Ссылка повреждена', 'Не удалось прочитать ссылку. Возьми новую в каталоге.');
+    return;
+  }
+
+  var left = (Number(payload.e) || 0) - Math.floor(Date.now() / 1000);
+  if (left <= 0) {
+    oops('Ссылка истекла', 'Ссылки живут 10 минут. Сделай новую в каталоге — это в два тапа.');
+    return;
+  }
+
+  fetch(SITE + 'catalog.json', { cache: 'no-store' })
+    .then(function (r) { return r.json(); })
+    .then(function (list) {
+      var app = (Array.isArray(list) ? list : []).filter(function (a) {
+        return a && a.slug === payload.s;
+      })[0];
+      if (!app) {
+        oops('Приложение не найдено', 'Похоже, карточку убрали из каталога.');
+        return;
+      }
+      render(app, left);
+    })
+    .catch(function () {
+      oops('Не удалось загрузить данные', 'Проверь интернет и обнови страницу.');
+    });
+
+  function render(app, left) {
+    var icon = /^https?:/i.test(app.iconUrl || '') ? app.iconUrl : SITE + (app.iconUrl || '');
+    var manifest = SITE + 'apps/' + encodeURIComponent(app.slug) + '/manifest.plist';
+    var href = 'itms-services://?action=download-manifest&url=' + encodeURIComponent(manifest);
+    var ios = isIOS();
+
+    root.innerHTML = '<div class="card">' +
+      '<img class="icon" src="' + esc(icon) + '" alt="">' +
+      '<h1>' + esc(app.name || '') + '</h1>' +
+      '<p class="meta">v' + esc(app.version || '?') +
+        (app.sizeFormatted ? ' · ' + esc(app.sizeFormatted) : '') + '</p>' +
+      (ios
+        ? '<a class="btn" id="go" href="' + esc(href) + '">Установить</a>'
+        : '<img class="qr" id="qr" alt="QR-код"><p class="hint">Наведи камеру iPhone на код</p>' +
+          '<a class="btn" id="copy" href="#">Скопировать ссылку</a>') +
+      '<p class="hint">Ссылка действует ещё <span class="timer" id="t">' + fmt(left) + '</span>.' +
+        (ios ? '<br>После нажатия подтверди установку на телефоне.' : '') + '</p>' +
+      '<a class="btn btn--ghost" href="' + SITE + '">Все приложения</a>' +
+      '</div>';
+
+    var t = document.getElementById('t');
+    var timer = setInterval(function () {
+      left -= 1;
+      if (left <= 0) {
+        clearInterval(timer);
+        oops('Ссылка истекла', 'Ссылки живут 10 минут. Сделай новую в каталоге — это в два тапа.');
+        return;
+      }
+      if (t) t.textContent = fmt(left);
+    }, 1000);
+
+    if (!ios) {
+      var img = document.getElementById('qr');
+      var copy = document.getElementById('copy');
+      loadQr().then(function (lib) {
+        var q = lib(0, 'M');
+        q.addData(location.href);
+        q.make();
+        img.src = 'data:image/svg+xml;charset=utf-8,' +
+          encodeURIComponent(q.createSvgTag({ cellSize: 5, margin: 2, scalable: true }));
+      }).catch(function () { img.style.display = 'none'; });
+
+      copy.addEventListener('click', function (e) {
+        e.preventDefault();
+        var done = function () { copy.textContent = '✓ Скопировано'; };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(location.href).then(done).catch(function () { fb(); });
+        } else { fb(); }
+        function fb() {
+          var ta = document.createElement('textarea');
+          ta.value = location.href;
+          ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.focus(); ta.select();
+          try { document.execCommand('copy'); } catch (err) {}
+          document.body.removeChild(ta); done();
+        }
+      });
+    }
+  }
+
+  var qrPromise = null;
+  function loadQr() {
+    if (window.qrcode) return Promise.resolve(window.qrcode);
+    if (qrPromise) return qrPromise;
+    qrPromise = new Promise(function (res, rej) {
+      var s = document.createElement('script');
+      s.src = QR_LIB;
+      s.onload = function () { res(window.qrcode); };
+      s.onerror = function () { rej(new Error('qr lib')); };
+      document.head.appendChild(s);
+    });
+    return qrPromise;
+  }
+})();
+</script>
+</body>
+</html>
