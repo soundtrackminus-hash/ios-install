@@ -67,7 +67,6 @@
     root.innerHTML = '<div class="card">' +
       '<h2>' + esc(title) + '</h2>' +
       '<p class="meta">' + esc(text) + '</p>' +
-      '<a class="btn" href="' + SITE + '">Открыть каталог</a>' +
       '</div>';
   }
 
@@ -90,21 +89,19 @@
     return;
   }
 
-  fetch(SITE + 'catalog.json', { cache: 'no-store' })
-    .then(function (r) { return r.json(); })
-    .then(function (list) {
-      var app = (Array.isArray(list) ? list : []).filter(function (a) {
-        return a && a.slug === payload.s;
-      })[0];
-      if (!app) {
-        oops('Приложение не найдено', 'Похоже, карточку убрали из каталога.');
-        return;
-      }
-      render(app, left);
-    })
-    .catch(function () {
-      oops('Не удалось загрузить данные', 'Проверь интернет и обнови страницу.');
-    });
+  // Всё нужное о приложении приехало в самой ссылке: каталог гостю читать незачем
+  // (он закрыт паролем, имя файла выводится из пароля).
+  if (!payload.n) {
+    oops('Ссылка устарела', 'Сделай свежую в каталоге — старые ссылки не несут данных приложения.');
+    return;
+  }
+  render({
+    slug: payload.s,
+    name: payload.n,
+    version: payload.v,
+    sizeFormatted: payload.z,
+    iconUrl: payload.i
+  }, left);
 
   function render(app, left) {
     var icon = /^https?:/i.test(app.iconUrl || '') ? app.iconUrl : SITE + (app.iconUrl || '');
@@ -123,7 +120,6 @@
           '<a class="btn" id="copy" href="#">Скопировать ссылку</a>') +
       '<p class="hint">Ссылка действует ещё <span class="timer" id="t">' + fmt(left) + '</span>.' +
         (ios ? '<br>После нажатия подтверди установку на телефоне.' : '') + '</p>' +
-      '<a class="btn btn--ghost" href="' + SITE + '">Все приложения</a>' +
       '</div>';
 
     var t = document.getElementById('t');

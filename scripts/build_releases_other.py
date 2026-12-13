@@ -19,7 +19,9 @@ BASE = Path("/root/projects/ios-install")
 OUT = BASE / "out"                # временные загрузки
 DONE = BASE / "done-other.json"   # словарь fileId -> {slug, entry, ...}
 LOG = BASE / "build-other.log"
-CATALOG = BASE / "catalog-other.json"
+from gate_paths import catalog_path  # имя файла каталога завязано на пароль сайта
+
+CATALOG = Path(catalog_path("catalog-other.json", BASE))
 SLUG_PREFIX = "o-"                # чтобы не пересекаться с основным каталогом
 MAX_ASSET = 2_000_000_000   # лимит одного ассета в GitHub Releases
 

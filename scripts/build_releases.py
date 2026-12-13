@@ -13,6 +13,7 @@ import tempfile
 import time
 import zipfile
 from pathlib import Path
+from gate_paths import catalog_path
 
 REPO = "soundtrackminus-hash/ios-install"
 IPA_DIR = Path("/srv/storage/ipa/selimseidov@gmail.com")  # 本地 IPA 源目录
@@ -291,7 +292,7 @@ def main():
                     os.unlink(p_)
 
     catalog.sort(key=lambda e: e["name"].lower())
-    (BASE / "catalog.json").write_text(
+    Path(catalog_path("catalog.json", BASE, create=True)).write_text(
         json.dumps(catalog, ensure_ascii=False, indent=1))
     log("ИТОГО в каталоге: %d" % len(catalog))
 

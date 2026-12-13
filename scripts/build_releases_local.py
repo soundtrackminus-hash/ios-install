@@ -13,6 +13,7 @@ import tempfile
 import time
 import zipfile
 from pathlib import Path
+from gate_paths import catalog_path
 
 REPO = "soundtrackminus-hash/ios-install"
 IPA_DIR = Path("/srv/storage/ipa/selimseidov@gmail.com")  # Локальная папка с IPA
@@ -306,7 +307,7 @@ def main():
             log("FAIL %s : %s" % (name, e))
     
     catalog.sort(key=lambda e: e["name"].lower())
-    (BASE / "catalog.json").write_text(
+    Path(catalog_path("catalog.json", BASE, create=True)).write_text(
         json.dumps(catalog, ensure_ascii=False, indent=1))
     log("ИТОГО в каталоге: %d" % len(catalog))
 

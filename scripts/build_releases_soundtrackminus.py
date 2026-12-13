@@ -20,7 +20,9 @@ BASE = Path("/root/projects/ios-install")
 OUT = BASE / "out"                # временные загрузки
 DONE = BASE / "done-soundtrackminus.json"   # словарь fileId -> {slug, entry, ...}
 LOG = BASE / "build-soundtrackminus.log"
-CATALOG = BASE / "catalog-soundtrackminus.json"
+from gate_paths import catalog_path  # имя файла каталога завязано на пароль сайта
+
+CATALOG = Path(catalog_path("catalog-soundtrackminus.json", BASE))
 SLUG_PREFIX = "o-"                # чтобы не пересекаться с основным каталогом
 MAX_ASSET = 2_000_000_000   # лимит одного ассета в GitHub Releases
 

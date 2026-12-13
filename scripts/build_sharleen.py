@@ -19,7 +19,9 @@ BASE = Path("/root/projects/ios-install")
 OUT = BASE / "out"
 DONE = BASE / "done-sharleen.json"
 LOG = BASE / "build-sharleen.log"
-CATALOG = BASE / "catalog-sharleen.json"
+from gate_paths import catalog_path  # имя файла каталога завязано на пароль сайта
+
+CATALOG = Path(catalog_path("catalog-sharleen.json", BASE))
 SLUG_PREFIX = "sharleen-"
 MAX_ASSET = 2_000_000_000
 

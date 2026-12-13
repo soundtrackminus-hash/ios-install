@@ -5,7 +5,9 @@ from pathlib import Path
 
 BASE = Path("/root/projects/ios-install")
 DONE = BASE / "done.json"
-CATALOG = BASE / "catalog.json"
+from gate_paths import catalog_path  # имя файла каталога завязано на пароль сайта
+
+CATALOG = Path(catalog_path("catalog.json", BASE))
 
 with open(DONE) as f:
     done = json.load(f)

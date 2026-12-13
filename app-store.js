@@ -21,12 +21,25 @@
       .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
   }
 
-  // Токен = base64url({"s":слаг,"e":время истечения}). Секрета нет — только срок жизни.
-  function makeToken(slug, ttl) {
-    return b64url(JSON.stringify({ s: slug, e: Math.floor(Date.now() / 1000) + (ttl || TTL) }));
+  // В токене едет всё, что нужно странице установки: слаг, срок жизни, имя, версия,
+  // размер и иконка. Каталог гостю читать незачем — он закрыт паролем.
+  function makeToken(app, ttl) {
+    return b64url(JSON.stringify({
+      s: app.slug,
+      e: Math.floor(Date.now() / 1000) + (ttl || TTL),
+      n: app.name || '',
+      v: app.version || '',
+      z: app.sizeFormatted || '',
+      i: app.iconUrl || ''
+    }));
   }
 
-  function buildLink(slug) { return siteBase() + 'i/?t=' + encodeURIComponent(makeToken(slug)); }
+  function buildLink(app) { return siteBase() + 'i/?t=' + encodeURIComponent(makeToken(app)); }
+
+  function appBySlug(slug) {
+    for (var i = 0; i < APPS.length; i++) if (APPS[i].slug === slug) return APPS[i];
+    return { slug: slug };
+  }
 
   function installHref(slug) {
     var manifest = siteBase() + 'apps/' + encodeURIComponent(slug) + '/manifest.plist';
@@ -85,8 +98,8 @@
     // Установка: на iPhone сразу отдаём манифест, на компьютере — страницу с QR-кодом.
     container.querySelectorAll('[data-go]').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        var slug = decodeURIComponent(btn.getAttribute('data-go'));
-        window.location.href = isIOS() ? installHref(slug) : buildLink(slug);
+        var app = appBySlug(decodeURIComponent(btn.getAttribute('data-go')));
+        window.location.href = isIOS() ? installHref(app.slug) : buildLink(app);
       });
     });
 
@@ -95,13 +108,14 @@
     Array.prototype.forEach.call(copyBtns, function (btn) {
       btn.addEventListener('click', function (e) {
         e.preventDefault();
-        var slug = decodeURIComponent(btn.getAttribute('data-copy'));
-        copyText(buildLink(slug), btn, btn.getAttribute('data-label'));
+        var app = appBySlug(decodeURIComponent(btn.getAttribute('data-copy')));
+        copyText(buildLink(app), btn, btn.getAttribute('data-label'));
       });
     });
     container.querySelectorAll('[data-qr]').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        showQr(btn.getAttribute('data-qr'), btn.getAttribute('data-qrname'));
+        var app = appBySlug(btn.getAttribute('data-qr'));
+        showQr(app, btn.getAttribute('data-qrname') || app.name);
       });
     });
   }
@@ -148,12 +162,12 @@
     return qrPromise;
   }
 
-  function showQr(slug, name) {
+  function showQr(app, name) {
     var modal = document.getElementById('qr-modal');
     document.getElementById('qr-title').textContent = name;
     var img = document.getElementById('qr-image');
     var hint = document.getElementById('qr-hint');
-    var url = buildLink(slug);
+    var url = buildLink(app);
 
     img.removeAttribute('src');
     img.style.display = '';
@@ -181,10 +195,17 @@
   document.getElementById('search').addEventListener('input', render);
   document.getElementById('sort').addEventListener('change', render);
 
-  fetch(window.CATALOG_URL || 'catalog.json').then(function (r) { return r.json(); }).then(function (list) {
-    APPS = Array.isArray(list) ? list : [];
-    render();
-  }).catch(function () {
-    container.innerHTML = '<p style="padding:1rem;color:#6b7280">Не удалось загрузить каталог.</p>';
-  });
+  // Каталог отдаёт gate.js после входа (window.GATE_READY). Без пароля адреса нет.
+  Promise.resolve(window.GATE_READY || window.CATALOG_URL || 'catalog.json')
+    .then(function (url) {
+      window.CATALOG_URL = url;
+      return fetch(url, { cache: 'no-store' });
+    })
+    .then(function (r) { return r.json(); })
+    .then(function (list) {
+      APPS = Array.isArray(list) ? list : [];
+      render();
+    }).catch(function () {
+      container.innerHTML = '<p style="padding:1rem;color:#6b7280">Не удалось загрузить каталог.</p>';
+    });
 })();

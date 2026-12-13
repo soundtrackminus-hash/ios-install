@@ -18,7 +18,9 @@ IPA_DIR = Path("/srv/storage/ipa/soundtrackminus@gmail.com")
 BASE = Path("/root/projects/ios-install")
 DONE = BASE / "done-soundtrackminus.json"
 LOG = BASE / "build-soundtrackminus-v2.log"
-CATALOG = BASE / "catalog-soundtrackminus.json"
+from gate_paths import catalog_path  # имя файла каталога завязано на пароль сайта
+
+CATALOG = Path(catalog_path("catalog-soundtrackminus.json", BASE))
 SLUG_PREFIX = "sm-"
 MAX_ASSET = 2_000_000_000
 
