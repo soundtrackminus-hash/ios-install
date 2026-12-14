@@ -26,6 +26,19 @@
   "description": "Авито"
  },
  {
+  "name": "Arena Spy Mystery Game",
+  "version": "1.2.0",
+  "slug": "o-alfa-bank-arena",
+  "bundleId": "com.aarena.app",
+  "size": 326978911,
+  "sizeFormatted": "311.8 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-alfa-bank-arena/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-alfa-bank-arena-1.2.0/o-alfa-bank-arena.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-alfa-bank-arena.png",
+  "searchTags": "o_alfa_bank_arena_альфа_банк_alfa_bank_alfabank_arena_spy_mystery_game",
+  "description": "Альфа-Банк от 10.12.2026"
+ },
+ {
   "name": "ATOY",
   "version": "13.95",
   "slug": "o-atoy",
@@ -37,6 +50,19 @@
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-atoy.png",
   "searchTags": "o_atoy",
   "description": "Йота"
+ },
+ {
+  "name": "BallTempo",
+  "version": "1.1",
+  "slug": "o-roket-bank",
+  "bundleId": "com.app.footballChallenger",
+  "size": 128287529,
+  "sizeFormatted": "122.3 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-roket-bank/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-roket-bank-1.1/o-roket-bank.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-roket-bank.png",
+  "searchTags": "o_roket_bank_рокет_банк_roketbank_rocketbank_balltempo",
+  "description": "РокетБанк от 7.12.2026"
  },
  {
   "name": "Billfo",
@@ -77,6 +103,32 @@
   "searchTags": "o_credit_europe_bank"
  },
  {
+  "name": "Gather Desc",
+  "version": "1.26.1",
+  "slug": "o-gigachat-gather-desc",
+  "bundleId": "com.getgatherai.app",
+  "size": 91673810,
+  "sizeFormatted": "87.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-gigachat-gather-desc/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-gigachat-gather-desc-1.26.1/o-gigachat-gather-desc.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-gigachat-gather-desc.png",
+  "searchTags": "o_gigachat_gather_desc_гигачат_gigachat_giga_chat_gather_desc_ии_нейросеть",
+  "description": "Giga chat"
+ },
+ {
+  "name": "Life Compass - Goal Tracker",
+  "version": "3.0",
+  "slug": "o-alfa-bank-life-compass",
+  "bundleId": "com.spiro.lifecompass",
+  "size": 306710549,
+  "sizeFormatted": "292.5 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-alfa-bank-life-compass/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-alfa-bank-life-compass-3.0/o-alfa-bank-life-compass.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-alfa-bank-life-compass.png",
+  "searchTags": "o_alfa_bank_life_compass_альфа_банк_alfa_bank_alfabank_life_compass_цели_трекер",
+  "description": "Альфа-Банк от 14.12.2026"
+ },
+ {
   "name": "MobileCheck",
   "version": "3.18.4",
   "slug": "o-mobile-check",
@@ -85,6 +137,19 @@
   "icon_url": "https://soundtrackminus-hash.github.io/ios-install/icons/o-mobile-check.png",
   "size": 231070163,
   "description": "Совкомбанк Бизнес"
+ },
+ {
+  "name": "Oscil - Focus Audio",
+  "version": "1.0",
+  "slug": "o-oscil",
+  "bundleId": "com.getoscil.oscil",
+  "size": 27467211,
+  "sizeFormatted": "26.2 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-oscil/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-oscil-1.0/o-oscil.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-oscil.png",
+  "searchTags": "o_oscil_сберзвук_сбер_звук_sberzvuk_oscil_focus_audio",
+  "description": "СберЗвук от 3.12.2026"
  },
  {
   "name": "Ozon Банк",
@@ -174,6 +239,45 @@
   "description": "РуТюб"
  },
  {
+  "name": "Strata Archeology",
+  "version": "1.4.1",
+  "slug": "o-tbank-strata",
+  "bundleId": "io.lithiclabs.strata",
+  "size": 500540864,
+  "sizeFormatted": "477.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-tbank-strata/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-tbank-strata-1.4.1/o-tbank-strata.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-tbank-strata.png",
+  "searchTags": "o_tbank_strata_т_банк_tbank_tinkoff_strata_archeology",
+  "description": "Т-Банк от 9.12.2026"
+ },
+ {
+  "name": "Team Assist",
+  "version": "1.2.0",
+  "slug": "o-alfa-biznes",
+  "bundleId": "com.event.network",
+  "size": 361545169,
+  "sizeFormatted": "344.8 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-alfa-biznes/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-alfa-biznes-1.2.0/o-alfa-biznes.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-alfa-biznes.png",
+  "searchTags": "o_alfa_biznes_альфа_бизнес_alfa_biznes_team_assist",
+  "description": "Альфа Бизнес от 8.12.2026"
+ },
+ {
+  "name": "Teens",
+  "version": "1.0.0",
+  "slug": "o-maks-teens",
+  "bundleId": "ru.teens.app",
+  "size": 70842463,
+  "sizeFormatted": "67.6 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-maks-teens/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-maks-teens-1.0.0/o-maks-teens.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-maks-teens.png",
+  "searchTags": "o_maks_teens_макс_maks_max_teens_мессенджер",
+  "description": "Мессенджер Макс от 13.12.2026"
+ },
+ {
   "name": "Tropa",
   "version": "1.3",
   "slug": "o-tropa",
@@ -210,6 +314,19 @@
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-zoodelivery.png",
   "searchTags": "o_zoodelivery",
   "description": "Premier кинотеатр"
+ },
+ {
+  "name": "АВК Гид",
+  "version": "6.24.0",
+  "slug": "o-metallinvestbank-avk",
+  "bundleId": "com.avkgrupp.gid",
+  "size": 116832285,
+  "sizeFormatted": "111.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-metallinvestbank-avk/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-metallinvestbank-avk-6.24.0/o-metallinvestbank-avk.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-metallinvestbank-avk.png",
+  "searchTags": "o_metallinvestbank_avk_металлинвестбанк_metallinvestbank_авк_гид_avk",
+  "description": "Металлинвестбанк от 15.11.2026"
  },
  {
   "name": "Альфа Инвестиции (Move Up With AI)",
@@ -338,6 +455,19 @@
   "searchTags": "o_kalendar_umnyy_pomoshchnik"
  },
  {
+  "name": "Кино.Дом",
+  "version": "1.0.7",
+  "slug": "o-kinodom",
+  "bundleId": "tv.fimstv.com",
+  "size": 103281532,
+  "sizeFormatted": "98.5 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-kinodom/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-kinodom-1.0.7/o-kinodom.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-kinodom.png",
+  "searchTags": "o_kinodom_кино_дом_kinodom_movix_фильмы_сериалы",
+  "description": "Movix от 15.11.2026"
+ },
+ {
   "name": "Кинотеатр Premier (PianoWave)",
   "version": "1.2.0",
   "slug": "o-pianowave",
@@ -349,6 +479,19 @@
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-pianowave.png",
   "searchTags": "o_pianowave_кинотеатр_premiere_премьер_premier",
   "description": "Кинотеатр Premier"
+ },
+ {
+  "name": "Корпоративный кабинет Бизнеса",
+  "version": "1.4.7",
+  "slug": "o-domru-business",
+  "bundleId": "com.business.corpcabinet",
+  "size": 61303213,
+  "sizeFormatted": "58.5 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-domru-business/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-domru-business-1.4.7/o-domru-business.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-domru-business.png",
+  "searchTags": "o_domru_business_дом_ру_бизнес_domru_business_корпоративный_кабинет",
+  "description": "Дом.ру Бизнес от 15.11.2026"
  },
  {
   "name": "Легко",
@@ -489,6 +632,19 @@
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-zdorove.png",
   "searchTags": "o_zdorove_согаз",
   "description": "СОГАЗ"
+ },
+ {
+  "name": "Учимся словам",
+  "version": "1.07",
+  "slug": "o-uchimsya-slovam",
+  "bundleId": "st.learner.main",
+  "size": 377935784,
+  "sizeFormatted": "360.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-uchimsya-slovam/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-uchimsya-slovam-1.07/o-uchimsya-slovam.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-uchimsya-slovam.png",
+  "searchTags": "o_uchimsya_slovam_учимся_словам_слова_учеба",
+  "description": "New river house limited от 6.09.2026"
  },
  {
   "name": "ФИНУСЛУГИ (FinNews)",
