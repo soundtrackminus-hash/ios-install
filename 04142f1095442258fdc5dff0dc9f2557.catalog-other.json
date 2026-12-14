@@ -647,18 +647,6 @@
   "description": "New river house limited от 6.09.2026"
  },
  {
-  "name": "ФИНУСЛУГИ (FinNews)",
-  "version": "4.17.0",
-  "slug": "o-finnews",
-  "bundleId": "org.news.finance.io",
-  "size": 194172736,
-  "sizeFormatted": "185.2 МБ",
-  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-finnews/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-finnews-4.17.0/o-finnews.ipa",
-  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-finnews.png",
-  "searchTags": "o_finnews_финуслуги"
- },
- {
   "name": "Яндекс Сим",
   "version": "1.7.0",
   "slug": "o-yandeks-sim",
