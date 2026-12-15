@@ -98,7 +98,7 @@
   "size": 231070168,
   "sizeFormatted": "220.4 МБ",
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-mobilecheck/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-mobilecheck-3.18.4/sm-mobilecheck.ipa",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-mobilecheck-3.18.4/default.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-mobilecheck.png",
   "searchTags": "sm_mobilecheck",
   "description": "Совкомбанк Бизнес"
@@ -111,7 +111,7 @@
   "size": 10821037,
   "sizeFormatted": "10.3 МБ",
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-photos/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-photos-3.9/sm-photos.ipa",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-photos-3.9/Photos.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-photos.png",
   "searchTags": "sm_photos",
   "description": "Фотогалерея Photos"
@@ -124,7 +124,7 @@
   "size": 134424281,
   "sizeFormatted": "128.2 МБ",
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-simpler/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-simpler-6.6.5/sm-simpler.ipa",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-simpler-6.6.5/Simpler_learn_English_easily.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-simpler.png",
   "searchTags": "sm_simpler",
   "description": "Приложение для изучения английского Simpler"
@@ -189,7 +189,7 @@
   "size": 294518686,
   "sizeFormatted": "280.9 МБ",
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-tropa/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-tropa-1.3/sm-tropa.ipa",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-tropa-1.3/default.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-tropa.png",
   "searchTags": "sm_tropa",
   "description": "ВК музыка"
@@ -202,7 +202,7 @@
   "size": 71053485,
   "sizeFormatted": "67.8 МБ",
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-yaqin/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-yaqin-1.3.0/sm-yaqin.ipa",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-yaqin-1.3.0/Yaqin.Messenger.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-yaqin.png",
   "searchTags": "sm_yaqin",
   "description": "Макс, Max"
@@ -228,7 +228,7 @@
   "size": 108158603,
   "sizeFormatted": "103.1 МБ",
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-bak-bonus/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-bak-bonus-1.1.1/sm-bak-bonus.ipa",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-bak-bonus-1.1.1/_.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-bak-bonus.png",
   "searchTags": "sm_bak_bonus",
   "description": "Газпромнефть"
@@ -345,7 +345,7 @@
   "size": 314724554,
   "sizeFormatted": "300.1 МБ",
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-legko/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-legko-6.89.0/sm-legko.ipa",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-legko-6.89.0/default.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-legko.png",
   "searchTags": "sm_legko_лента_lenta",
   "description": "Лента"
@@ -397,7 +397,7 @@
   "size": 99046135,
   "sizeFormatted": "94.5 МБ",
   "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-zdorove/manifest.plist",
-  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-zdorove-3.13.2/sm-zdorove.ipa",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-zdorove-3.13.2/_._.ipa",
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-zdorove.png",
   "searchTags": "sm_zdorove_согаз",
   "description": "СОГАЗ"
