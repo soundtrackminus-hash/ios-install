@@ -104,6 +104,19 @@
   "description": "Совкомбанк Бизнес"
  },
  {
+  "name": "MysticalMerchant",
+  "version": "1.1",
+  "slug": "sm-mystical-merchant",
+  "bundleId": "com.piotukh.katsiaryna.mysticalMerchant",
+  "size": 263593250,
+  "sizeFormatted": "251.4 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-mystical-merchant/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-mystical-merchant-1.1/sm-mystical-merchant.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-mystical-merchant.png",
+  "searchTags": "sm_mystical_merchant_т_банк_бизнес_tbank_t-bank_тинькофф_бизнес_mysticalmerchant_игра_mystical_merchant",
+  "description": "Т Банк Бизнес от 15.12"
+ },
+ {
   "name": "Photos",
   "version": "3.9",
   "slug": "sm-photos",
