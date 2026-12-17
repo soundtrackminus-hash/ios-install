@@ -10,10 +10,18 @@
 
   function dirOf(url) { return String(url).replace(/[^\/]*$/, ''); }
 
-  // Корень сайта (там же, где каталог) — работает и на основном сайте, и на клоне.
+  // Корень сайта — там, где лежит сам app-store.js (он всегда в корне).
+  // Раньше корень вычислялся из имени каталога; на страницах вида
+  // soundtrackminus.html это давало «/soundtrackminus.html/i/?t=…» и все ссылки отдавали 404.
+  var SITE_ROOT = (function () {
+    var s = document.currentScript && document.currentScript.src;
+    return s ? s.replace(/[^\/]*$/, '') : (location.origin + '/');
+  })();
+
+  // Корень сайта — работает и на основном сайте, и на клоне.
   function siteBase() {
-    var d = dirOf(window.CATALOG_URL || 'catalog.json');
-    return new URL(d, location.href).href.replace(/\/+$/, '') + '/';
+    var d = dirOf(window.CATALOG_URL || '');
+    return d ? new URL(d, location.href).href.replace(/\/+$/, '') + '/' : SITE_ROOT;
   }
 
   function b64url(str) {
