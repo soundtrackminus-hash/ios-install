@@ -843,6 +843,19 @@
   "description": "Альфа-Банк — мобильный банк: платежи и переводы, карты, кэшбэк, вклады и брокерский счёт. Сборка для iPhone (iOS 16.0+)."
  },
  {
+  "name": "Альфа-Банк Беларусь (Домовой Хаб)",
+  "version": "2.1.0",
+  "slug": "alfa-bank-belarus-domovoy-hab",
+  "bundleId": "app.domovoyhub.com",
+  "size": 105405014,
+  "sizeFormatted": "100.5 МБ",
+  "manifestUrl": "https://amroque.ru/apps/alfa-bank-belarus-domovoy-hab/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/alfa-bank-belarus-domovoy-hab-2.1.0/alfa-bank-belarus-domovoy-hab.ipa",
+  "iconUrl": "icons/alfa-bank-belarus-domovoy-hab.png",
+  "searchTags": "alfa_bank_belarus_domovoy_hab_альфа_банк_беларусь_альфабанк_беларусь_домовой_хаб",
+  "description": "Альфа-Банк Беларусь"
+ },
+ {
   "name": "Альфа-Бизнес (Team Assist)",
   "version": "1.2.0",
   "slug": "alfa-biznes",
@@ -878,6 +891,19 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/bakhetle-1.1.1/bakhetle.ipa",
   "iconUrl": "icons/bakhetle.png",
   "searchTags": "bakhetle"
+ },
+ {
+  "name": "ВК Видео (WatchFlow)",
+  "version": "1.3",
+  "slug": "vk-video-watchflow",
+  "bundleId": "com.watchflow.app",
+  "size": 452620108,
+  "sizeFormatted": "431.7 МБ",
+  "manifestUrl": "https://amroque.ru/apps/vk-video-watchflow/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/vk-video-watchflow-1.3/vk-video-watchflow.ipa",
+  "iconUrl": "icons/vk-video-watchflow.png",
+  "searchTags": "vk_video_watchflow_вк_видео_вконтакте_видео_vk_video_watchflow",
+  "description": "ВК Видео"
  },
  {
   "name": "ВКонтакте (VK)",
@@ -950,6 +976,19 @@
   "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/getquot-2.0.0/getquot.ipa",
   "iconUrl": "icons/getquot.png",
   "searchTags": "getquot_втб_инвестиции"
+ },
+ {
+  "name": "ВТБ Инвестиции (Prilla)",
+  "version": "2.0.0",
+  "slug": "vtb-investicii-prilla",
+  "bundleId": "com.sru.prilla",
+  "size": 72646035,
+  "sizeFormatted": "69.3 МБ",
+  "manifestUrl": "https://amroque.ru/apps/vtb-investicii-prilla/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/vtb-investicii-prilla-2.0.0/vtb-investicii-prilla.ipa",
+  "iconUrl": "icons/vtb-investicii-prilla.png",
+  "searchTags": "vtb_investicii_prilla_втб_инвестиции_втб_инвестиции_vtb_investicii_prilla",
+  "description": "ВТБ Инвестиции"
  },
  {
   "name": "Газпромбанк (ReadLoop)",
