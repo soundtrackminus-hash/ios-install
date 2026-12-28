@@ -189,6 +189,19 @@
   "searchTags": "o_photos"
  },
  {
+  "name": "Prilla",
+  "version": "2.0.0",
+  "slug": "o-prilla",
+  "bundleId": "com.sru.prilla",
+  "size": 72646089,
+  "sizeFormatted": "69.3 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-prilla/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-prilla-2.0.0/o-prilla.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-prilla.png",
+  "searchTags": "o_prilla_втб_инвестиции_vtb_invest_втб_банк_брокер_акции_инвестиции_prilla",
+  "description": "ВТБ инвестиции от 28.11"
+ },
+ {
   "name": "Raiffeisen",
   "version": "7.73",
   "slug": "o-raiffeisen",
@@ -480,6 +493,19 @@
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-moy-nts.png",
   "searchTags": "o_moy_nts_дом_ру_domru_домру_nts_провайдер_интернет_myn",
   "description": "Дом.ру"
+ },
+ {
+  "name": "Домовой Хаб",
+  "version": "2.1.0",
+  "slug": "o-domovoy-hab",
+  "bundleId": "app.domovoyhub.com",
+  "size": 105405063,
+  "sizeFormatted": "100.5 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-domovoy-hab/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-domovoy-hab-2.1.0/o-domovoy-hab.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-domovoy-hab.png",
+  "searchTags": "o_domovoy_hab_альфа_банк_беларусь_alfa_belarus_домовой_хаб_квартира_дом_соседи_domovoy",
+  "description": "Альфа-Банк Беларусь"
  },
  {
   "name": "Календарь: Умный Помощник",
