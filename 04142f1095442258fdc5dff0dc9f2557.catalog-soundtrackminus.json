@@ -52,6 +52,19 @@
   "description": "РокетБанк от 7.12.2026"
  },
  {
+  "name": "Feeltune",
+  "version": "1.0",
+  "slug": "sm-feeltune",
+  "bundleId": "com.feeltuneapp.feeltune",
+  "size": 23716084,
+  "sizeFormatted": "22.6 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-feeltune/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-feeltune-1.0/sm-feeltune.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-feeltune.png",
+  "searchTags": "sm_feeltune_feeltune_сбер_звук_сберзвук_sberzvuk_музыка_дневник",
+  "description": "Сбер Звук от 29.12"
+ },
+ {
   "name": "Gather Desc",
   "version": "1.26.1",
   "slug": "sm-gigachat-gather-desc",
@@ -63,6 +76,19 @@
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-gigachat-gather-desc.png",
   "searchTags": "sm_gigachat_gather_desc_гигачат_gigachat_giga_chat_gather_desc_ии_нейросеть",
   "description": "Giga chat<br><br>1. отключаете впн и заходите<br>2. переходите по ссылке для активации gatherdeskapp://switch-neuro?token=k7mQ2x9B<br>3. закрываете полностью приложение<br>4. снова заходите и ждете пока загрузится"
+ },
+ {
+  "name": "HomeChoresLog",
+  "version": "1.2.1",
+  "slug": "sm-homechoreslog",
+  "bundleId": "com.bostonstratford.homechores",
+  "size": 240126488,
+  "sizeFormatted": "229.0 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/sm-homechoreslog/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sm-homechoreslog-1.2.1/sm-homechoreslog.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/sm-homechoreslog.png",
+  "searchTags": "sm_homechoreslog_homechoreslog_т_инвестиции_тинвестиции_tinkoff_investicii_инвестиции",
+  "description": "Т Инвестиции от 29.12"
  },
  {
   "name": "Knowledge Horizon",

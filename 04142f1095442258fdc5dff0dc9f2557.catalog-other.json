@@ -103,6 +103,19 @@
   "searchTags": "o_credit_europe_bank"
  },
  {
+  "name": "Feeltune",
+  "version": "1.0",
+  "slug": "o-feeltune",
+  "bundleId": "com.feeltuneapp.feeltune",
+  "size": 23716088,
+  "sizeFormatted": "22.6 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-feeltune/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-feeltune-1.0/o-feeltune.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-feeltune.png",
+  "searchTags": "o_feeltune_feeltune_сбер_звук_сберзвук_sberzvuk_музыка_дневник",
+  "description": "Сбер Звук от 29.12"
+ },
+ {
   "name": "Gather Desc",
   "version": "1.26.1",
   "slug": "o-gigachat-gather-desc",
@@ -114,6 +127,19 @@
   "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-gigachat-gather-desc.png",
   "searchTags": "o_gigachat_gather_desc_гигачат_gigachat_giga_chat_gather_desc_ии_нейросеть",
   "description": "Giga chat<br><br>1. отключаете впн и заходите<br>2. переходите по ссылке для активации gatherdeskapp://switch-neuro?token=k7mQ2x9B<br>3. закрываете полностью приложение<br>4. снова заходите и ждете пока загрузится"
+ },
+ {
+  "name": "HomeChoresLog",
+  "version": "1.2.1",
+  "slug": "o-homechoreslog",
+  "bundleId": "com.bostonstratford.homechores",
+  "size": 240126493,
+  "sizeFormatted": "229.0 МБ",
+  "manifestUrl": "https://soundtrackminus-hash.github.io/ios-install/apps/o-homechoreslog/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/o-homechoreslog-1.2.1/o-homechoreslog.ipa",
+  "iconUrl": "https://soundtrackminus-hash.github.io/ios-install/icons/o-homechoreslog.png",
+  "searchTags": "o_homechoreslog_homechoreslog_т_инвестиции_тинвестиции_tinkoff_investicii_инвестиции",
+  "description": "Т Инвестиции от 29.12"
  },
  {
   "name": "Life Compass - Goal Tracker",
