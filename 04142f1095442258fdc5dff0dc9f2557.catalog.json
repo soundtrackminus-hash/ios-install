@@ -1347,6 +1347,19 @@
   "description": "Сбер Вжух оплата часами"
  },
  {
+  "name": "СберЗвук (Feeltune)",
+  "version": "1.0",
+  "slug": "sberzvuk-feeltune",
+  "bundleId": "com.feeltuneapp.feeltune",
+  "size": 23716038,
+  "sizeFormatted": "22.6 МБ",
+  "manifestUrl": "https://amroque.ru/apps/sberzvuk-feeltune/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/sberzvuk-feeltune-1.0/sberzvuk-feeltune.ipa",
+  "iconUrl": "icons/sberzvuk-feeltune.png",
+  "searchTags": "sberzvuk_feeltune_сберзвук_сбер_звук_сбербанк_feeltune",
+  "description": "СберЗвук"
+ },
+ {
   "name": "СберЗвук (My Flow)",
   "version": "1.2",
   "slug": "my-flow",
@@ -1505,6 +1518,19 @@
   "iconUrl": "icons/t-biznes-mystical-merchant.png",
   "searchTags": "t_biznes_mystical_merchant_т_бизнес_тбизнес_т_банк_тбанк_tbank_tinkoff_mystical_merchant_бизнес",
   "description": "Т-Банк для бизнеса"
+ },
+ {
+  "name": "Т-Инвестиции (HomeChoresLog)",
+  "version": "1.2.1",
+  "slug": "t-investicii-homechoreslog",
+  "bundleId": "com.bostonstratford.homechores",
+  "size": 240126428,
+  "sizeFormatted": "229.0 МБ",
+  "manifestUrl": "https://amroque.ru/apps/t-investicii-homechoreslog/manifest.plist",
+  "downloadUrl": "https://github.com/soundtrackminus-hash/ios-install/releases/download/t-investicii-homechoreslog-1.2.1/t-investicii-homechoreslog.ipa",
+  "iconUrl": "icons/t-investicii-homechoreslog.png",
+  "searchTags": "t_investicii_homechoreslog_т_инвестиции_тинвестиции_т_банк_тбанк_tbank_homechores",
+  "description": "Т-Инвестиции"
  },
  {
   "name": "Тинькофф",
